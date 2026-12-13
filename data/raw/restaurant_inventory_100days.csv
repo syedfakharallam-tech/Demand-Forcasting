@@ -1,0 +1,1001 @@
+Date,Item_ID,Item_Name,Category,Subcategory,Unit,Current_Stock,Reorder_Level,Daily_Usage,Lead_Time,Price_per_Unit,Supplier_Name,Seasonal_Factor,Waste_Percentage
+10/06/2025,1,Paneer,Veg,Dairy,kg,21.45,8.12,2.19,1,450,Supplier A,1.11,2.98
+10/06/2025,2,Tomato,Veg,Vegetable,kg,12.84,5.34,0.95,4,40,Supplier A,0.81,3.54
+10/06/2025,3,Onion,Veg,Vegetable,kg,22.35,4.49,4.86,4,35,Supplier A,1.23,4.96
+10/06/2025,4,Chicken,Non-Veg,Meat,kg,8.36,3.16,3.25,3,250,Supplier C,0.9,3.06
+10/06/2025,5,Mutton,Non-Veg,Meat,kg,12.31,6.19,1.81,3,600,Supplier A,1.07,3.09
+10/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,16.92,9.02,4.92,3,280,Supplier C,0.85,0.85
+10/06/2025,7,Eggs,Non-Veg,Poultry,pieces,23.13,6.94,4,2,6,Supplier B,0.87,1.52
+10/06/2025,8,Rice,Veg,Grain,kg,15.18,3.85,3.58,1,70,Supplier C,0.92,4.17
+10/06/2025,9,Sugar,Veg,Grocery,kg,9.99,8.29,2.26,2,50,Supplier A,1.18,2.6
+10/06/2025,10,Milk,Veg,Dairy,liter,11.47,8.9,6,4,50,Supplier A,1.43,4.7
+11/06/2025,1,Paneer,Veg,Dairy,kg,22.02,3.62,3.19,3,450,Supplier A,1.47,2.6
+11/06/2025,2,Tomato,Veg,Vegetable,kg,20.51,6.78,4.3,4,40,Supplier C,1,1.78
+11/06/2025,3,Onion,Veg,Vegetable,kg,10.05,8.62,2.94,1,35,Supplier B,1.1,0.08
+11/06/2025,4,Chicken,Non-Veg,Meat,kg,11.68,3.1,2.28,3,250,Supplier B,1.31,3.53
+11/06/2025,5,Mutton,Non-Veg,Meat,kg,10.08,5.51,3.97,1,600,Supplier C,1.4,4.57
+11/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,8.95,5.6,2.52,2,280,Supplier C,1.31,1.63
+11/06/2025,7,Eggs,Non-Veg,Poultry,pieces,17.12,6.93,8,3,6,Supplier A,1.3,0.6
+11/06/2025,8,Rice,Veg,Grain,kg,17.34,8.4,3.92,3,70,Supplier B,1.3,0.2
+11/06/2025,9,Sugar,Veg,Grocery,kg,12.59,4.41,1,4,50,Supplier C,1.02,3.18
+11/06/2025,10,Milk,Veg,Dairy,liter,22.61,4.75,4,1,50,Supplier C,0.94,2.7
+12/06/2025,1,Paneer,Veg,Dairy,kg,18.72,7.86,4.74,4,450,Supplier A,1.37,4.65
+12/06/2025,2,Tomato,Veg,Vegetable,kg,21.42,8.63,3.35,4,40,Supplier A,1.42,2.08
+12/06/2025,3,Onion,Veg,Vegetable,kg,8.79,5.49,1.96,2,35,Supplier A,0.96,0.55
+12/06/2025,4,Chicken,Non-Veg,Meat,kg,19.69,9.03,2.42,3,250,Supplier B,1.17,0.82
+12/06/2025,5,Mutton,Non-Veg,Meat,kg,18.07,4.89,2.68,4,600,Supplier B,1.03,4.71
+12/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,18.38,5.55,2.83,1,280,Supplier C,0.97,1.27
+12/06/2025,7,Eggs,Non-Veg,Poultry,pieces,19.46,5.11,7,1,6,Supplier B,0.99,4.99
+12/06/2025,8,Rice,Veg,Grain,kg,16.06,3.23,4.89,4,70,Supplier A,0.97,4.54
+12/06/2025,9,Sugar,Veg,Grocery,kg,13.49,9.9,1.15,4,50,Supplier B,0.86,2.96
+12/06/2025,10,Milk,Veg,Dairy,liter,16.56,8.1,8,4,50,Supplier C,1.49,2.35
+13/06/2025,1,Paneer,Veg,Dairy,kg,19.54,8.59,2.29,1,450,Supplier C,0.93,1.6
+13/06/2025,2,Tomato,Veg,Vegetable,kg,14.54,7.74,0.68,3,40,Supplier A,1.37,3.56
+13/06/2025,3,Onion,Veg,Vegetable,kg,8.51,9.58,2.07,4,35,Supplier B,1.46,1.93
+13/06/2025,4,Chicken,Non-Veg,Meat,kg,11.24,3.79,1.12,3,250,Supplier A,1.29,2.71
+13/06/2025,5,Mutton,Non-Veg,Meat,kg,9.15,9.88,1.53,4,600,Supplier C,0.97,2.65
+13/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,19.38,9.3,0.92,3,280,Supplier B,1,0.94
+13/06/2025,7,Eggs,Non-Veg,Poultry,pieces,18.89,9.28,3,4,6,Supplier B,1.42,2.02
+13/06/2025,8,Rice,Veg,Grain,kg,23.36,8.5,4.33,4,70,Supplier B,0.81,3.03
+13/06/2025,9,Sugar,Veg,Grocery,kg,15.91,3.04,0.96,4,50,Supplier B,1.14,1.53
+13/06/2025,10,Milk,Veg,Dairy,liter,17.78,4.57,3,1,50,Supplier C,1.15,0.09
+14/06/2025,1,Paneer,Veg,Dairy,kg,11.8,8.21,1.3,3,450,Supplier A,1.2,3.29
+14/06/2025,2,Tomato,Veg,Vegetable,kg,11.44,4.86,0.92,2,40,Supplier C,1.49,2.95
+14/06/2025,3,Onion,Veg,Vegetable,kg,21.28,6.04,2.69,1,35,Supplier B,1.2,2.51
+14/06/2025,4,Chicken,Non-Veg,Meat,kg,10.65,8.06,2.72,3,250,Supplier B,1.34,2.86
+14/06/2025,5,Mutton,Non-Veg,Meat,kg,20.62,6.29,0.7,2,600,Supplier C,1.06,4.57
+14/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,19.49,6,0.57,1,280,Supplier C,1.49,2.86
+14/06/2025,7,Eggs,Non-Veg,Poultry,pieces,13.42,5.7,4,3,6,Supplier A,1.14,1.34
+14/06/2025,8,Rice,Veg,Grain,kg,13.1,8.91,2.18,3,70,Supplier A,0.87,2.85
+14/06/2025,9,Sugar,Veg,Grocery,kg,23.12,3.98,3.27,3,50,Supplier C,1.03,1.48
+14/06/2025,10,Milk,Veg,Dairy,liter,23.46,7.92,8,4,50,Supplier C,1.01,2.76
+15/06/2025,1,Paneer,Veg,Dairy,kg,11.23,7.28,2.39,4,450,Supplier B,1.15,2.56
+15/06/2025,2,Tomato,Veg,Vegetable,kg,18.84,7.91,4.09,4,40,Supplier B,1.42,0.25
+15/06/2025,3,Onion,Veg,Vegetable,kg,14.3,6.07,0.62,3,35,Supplier B,1.13,0.18
+15/06/2025,4,Chicken,Non-Veg,Meat,kg,12.24,7.14,2.94,2,250,Supplier C,0.83,1.25
+15/06/2025,5,Mutton,Non-Veg,Meat,kg,14.92,5.29,1.86,4,600,Supplier C,0.95,3.85
+15/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,9.58,3.36,3.3,4,280,Supplier A,1.29,2.06
+15/06/2025,7,Eggs,Non-Veg,Poultry,pieces,23.89,9.83,8,4,6,Supplier C,0.83,3.57
+15/06/2025,8,Rice,Veg,Grain,kg,13.79,8.21,2.29,2,70,Supplier B,1.47,0.13
+15/06/2025,9,Sugar,Veg,Grocery,kg,19.7,5.86,4.26,2,50,Supplier B,1.11,4.58
+15/06/2025,10,Milk,Veg,Dairy,liter,21.72,7.62,6,1,50,Supplier C,1.16,3.19
+16/06/2025,1,Paneer,Veg,Dairy,kg,15,8.11,3.46,3,450,Supplier A,1.05,1.24
+16/06/2025,2,Tomato,Veg,Vegetable,kg,9.13,3.81,3.91,1,40,Supplier C,1.02,0.47
+16/06/2025,3,Onion,Veg,Vegetable,kg,12.54,3.12,4.91,2,35,Supplier A,1.13,2.46
+16/06/2025,4,Chicken,Non-Veg,Meat,kg,12.79,5.79,1.28,2,250,Supplier B,1.42,4.75
+16/06/2025,5,Mutton,Non-Veg,Meat,kg,6.9,9.53,1.67,4,600,Supplier B,1.26,4.28
+16/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,7.29,7.5,1.23,1,280,Supplier C,1.25,4.34
+16/06/2025,7,Eggs,Non-Veg,Poultry,pieces,17.63,5.72,4,4,6,Supplier B,1.37,0.64
+16/06/2025,8,Rice,Veg,Grain,kg,18.58,8.74,4.19,4,70,Supplier C,0.94,4.53
+16/06/2025,9,Sugar,Veg,Grocery,kg,7.32,3.13,0.81,3,50,Supplier A,1.04,3.09
+16/06/2025,10,Milk,Veg,Dairy,liter,18.78,7.77,8,2,50,Supplier B,1,4.07
+17/06/2025,1,Paneer,Veg,Dairy,kg,16.48,7.4,1.03,1,450,Supplier B,1.09,0.2
+17/06/2025,2,Tomato,Veg,Vegetable,kg,18.07,5.96,4.85,4,40,Supplier B,1.49,4.03
+17/06/2025,3,Onion,Veg,Vegetable,kg,12.94,8.43,2.36,4,35,Supplier B,1.19,4.34
+17/06/2025,4,Chicken,Non-Veg,Meat,kg,16.77,8.18,1.57,3,250,Supplier A,1.43,0.52
+17/06/2025,5,Mutton,Non-Veg,Meat,kg,20.17,5.24,2.77,3,600,Supplier B,0.84,0.5
+17/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,22.52,5.48,4.81,4,280,Supplier A,1.47,4.75
+17/06/2025,7,Eggs,Non-Veg,Poultry,pieces,15.4,3.58,3,1,6,Supplier A,1.03,1.47
+17/06/2025,8,Rice,Veg,Grain,kg,19.82,8.54,3.53,1,70,Supplier B,1.45,0.57
+17/06/2025,9,Sugar,Veg,Grocery,kg,24.82,3.39,4.88,3,50,Supplier A,1.05,4.44
+17/06/2025,10,Milk,Veg,Dairy,liter,21.53,7.82,2,2,50,Supplier B,0.87,3.09
+18/06/2025,1,Paneer,Veg,Dairy,kg,16.39,3.51,0.88,2,450,Supplier B,0.9,4.46
+18/06/2025,2,Tomato,Veg,Vegetable,kg,11.31,7.07,2.81,1,40,Supplier C,1.37,1.85
+18/06/2025,3,Onion,Veg,Vegetable,kg,24.55,8.27,4.76,2,35,Supplier B,1.14,3.54
+18/06/2025,4,Chicken,Non-Veg,Meat,kg,17.78,4.74,2.2,3,250,Supplier A,1.14,0.56
+18/06/2025,5,Mutton,Non-Veg,Meat,kg,12.58,3.39,0.55,4,600,Supplier B,1.38,3.84
+18/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,19.07,4.66,3.85,1,280,Supplier C,1,1.87
+18/06/2025,7,Eggs,Non-Veg,Poultry,pieces,20.93,6.05,8,2,6,Supplier B,1.48,0.06
+18/06/2025,8,Rice,Veg,Grain,kg,19.06,6.69,0.69,3,70,Supplier C,0.98,4.6
+18/06/2025,9,Sugar,Veg,Grocery,kg,9.76,4.16,3.63,1,50,Supplier A,1.12,3.48
+18/06/2025,10,Milk,Veg,Dairy,liter,20.45,5.69,5,3,50,Supplier C,1,0.23
+19/06/2025,1,Paneer,Veg,Dairy,kg,23.13,6.19,4.78,4,450,Supplier B,0.92,1.68
+19/06/2025,2,Tomato,Veg,Vegetable,kg,14.23,4.61,3.41,4,40,Supplier C,1.48,0.39
+19/06/2025,3,Onion,Veg,Vegetable,kg,20.41,6.75,4.94,1,35,Supplier A,1.22,2.06
+19/06/2025,4,Chicken,Non-Veg,Meat,kg,8.72,3.53,1.72,2,250,Supplier A,1.31,4.75
+19/06/2025,5,Mutton,Non-Veg,Meat,kg,14.53,9.53,3.26,2,600,Supplier B,0.92,2.76
+19/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,19.01,6.36,2.35,3,280,Supplier B,1.22,0.75
+19/06/2025,7,Eggs,Non-Veg,Poultry,pieces,28.55,8.89,9,1,6,Supplier B,0.83,0.32
+19/06/2025,8,Rice,Veg,Grain,kg,6.31,3.53,1.1,4,70,Supplier B,1.5,4.06
+19/06/2025,9,Sugar,Veg,Grocery,kg,18.31,8.38,4.98,1,50,Supplier A,1.06,3.79
+19/06/2025,10,Milk,Veg,Dairy,liter,16.76,3.9,5,3,50,Supplier A,0.95,1.37
+20/06/2025,1,Paneer,Veg,Dairy,kg,20.8,3.33,4.45,3,450,Supplier C,1.27,0.57
+20/06/2025,2,Tomato,Veg,Vegetable,kg,19.42,6.64,2.84,4,40,Supplier B,1.48,4.08
+20/06/2025,3,Onion,Veg,Vegetable,kg,17.78,7.13,0.9,3,35,Supplier B,1.33,0.14
+20/06/2025,4,Chicken,Non-Veg,Meat,kg,18.85,4.49,3.29,2,250,Supplier C,1.49,3.09
+20/06/2025,5,Mutton,Non-Veg,Meat,kg,17.79,6.88,3.24,3,600,Supplier B,1.04,4.52
+20/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,19.56,5.78,2.81,3,280,Supplier B,1.29,2.62
+20/06/2025,7,Eggs,Non-Veg,Poultry,pieces,15.89,8.89,4,1,6,Supplier C,1.12,1.29
+20/06/2025,8,Rice,Veg,Grain,kg,17.3,5.3,4.91,3,70,Supplier C,1.04,2.9
+20/06/2025,9,Sugar,Veg,Grocery,kg,14.82,7.09,2.92,3,50,Supplier A,1.25,0.69
+20/06/2025,10,Milk,Veg,Dairy,liter,23.45,5.88,8,4,50,Supplier A,1.27,2.37
+21/06/2025,1,Paneer,Veg,Dairy,kg,9.16,3.29,1.28,1,450,Supplier B,1.04,1.73
+21/06/2025,2,Tomato,Veg,Vegetable,kg,13.87,6.74,0.64,4,40,Supplier B,1.05,1.03
+21/06/2025,3,Onion,Veg,Vegetable,kg,18.13,3.28,2.77,1,35,Supplier A,1.28,2.41
+21/06/2025,4,Chicken,Non-Veg,Meat,kg,10.15,5.64,2.8,1,250,Supplier B,1.36,1.38
+21/06/2025,5,Mutton,Non-Veg,Meat,kg,11.64,4.47,3.87,3,600,Supplier C,0.97,4.62
+21/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,16.89,8.04,3.92,2,280,Supplier B,0.98,0.18
+21/06/2025,7,Eggs,Non-Veg,Poultry,pieces,22.31,8.91,7,3,6,Supplier C,0.88,2.66
+21/06/2025,8,Rice,Veg,Grain,kg,15.5,4.7,2.51,1,70,Supplier A,0.93,3.69
+21/06/2025,9,Sugar,Veg,Grocery,kg,20.65,3.62,3.04,2,50,Supplier B,1.42,0.6
+21/06/2025,10,Milk,Veg,Dairy,liter,16.11,5.49,4,1,50,Supplier B,0.86,2.49
+22/06/2025,1,Paneer,Veg,Dairy,kg,16.72,8.22,2.92,1,450,Supplier C,1.07,2.82
+22/06/2025,2,Tomato,Veg,Vegetable,kg,20.51,7.25,2.02,3,40,Supplier C,1.49,1.78
+22/06/2025,3,Onion,Veg,Vegetable,kg,11.79,3.71,3.23,2,35,Supplier A,1.14,1.83
+22/06/2025,4,Chicken,Non-Veg,Meat,kg,10.65,8.64,4.33,4,250,Supplier A,0.86,4.48
+22/06/2025,5,Mutton,Non-Veg,Meat,kg,14.02,9.88,2.86,3,600,Supplier B,1.2,4.48
+22/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,9.71,9.83,4.63,2,280,Supplier B,1.27,0.85
+22/06/2025,7,Eggs,Non-Veg,Poultry,pieces,24.78,6.75,9,2,6,Supplier C,1.34,1.4
+22/06/2025,8,Rice,Veg,Grain,kg,11.2,5.98,1.34,1,70,Supplier B,1.17,3.68
+22/06/2025,9,Sugar,Veg,Grocery,kg,20.2,3.61,3.68,2,50,Supplier C,1.14,0.77
+22/06/2025,10,Milk,Veg,Dairy,liter,8.78,5.36,3,2,50,Supplier B,1.18,2.74
+23/06/2025,1,Paneer,Veg,Dairy,kg,16.68,3.62,1.41,3,450,Supplier B,1.33,3.41
+23/06/2025,2,Tomato,Veg,Vegetable,kg,15.25,5.88,3.18,2,40,Supplier C,1.4,0.53
+23/06/2025,3,Onion,Veg,Vegetable,kg,14.99,9.53,3.86,3,35,Supplier C,0.93,4.69
+23/06/2025,4,Chicken,Non-Veg,Meat,kg,16.92,7.02,0.8,4,250,Supplier B,1.38,3.91
+23/06/2025,5,Mutton,Non-Veg,Meat,kg,20.87,8.78,3.88,1,600,Supplier C,1.27,4.07
+23/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,13.23,9.14,2.85,1,280,Supplier A,1.12,3.41
+23/06/2025,7,Eggs,Non-Veg,Poultry,pieces,18.65,6.24,8,2,6,Supplier B,1.11,2.7
+23/06/2025,8,Rice,Veg,Grain,kg,13.43,5.74,3.1,2,70,Supplier B,1.43,2.72
+23/06/2025,9,Sugar,Veg,Grocery,kg,10.06,9.58,3.31,3,50,Supplier A,1.29,3.65
+23/06/2025,10,Milk,Veg,Dairy,liter,20.91,7.34,4,4,50,Supplier A,1.2,3.71
+24/06/2025,1,Paneer,Veg,Dairy,kg,21.28,7.95,4.99,3,450,Supplier B,0.82,3.72
+24/06/2025,2,Tomato,Veg,Vegetable,kg,19.5,9.14,3.06,1,40,Supplier B,1.18,0.51
+24/06/2025,3,Onion,Veg,Vegetable,kg,14.06,7.23,2.2,3,35,Supplier B,0.9,3.99
+24/06/2025,4,Chicken,Non-Veg,Meat,kg,17.36,8.04,1.53,3,250,Supplier A,1.2,2.99
+24/06/2025,5,Mutton,Non-Veg,Meat,kg,17.71,8.79,3.72,2,600,Supplier B,1.21,4.54
+24/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,14.23,9.63,2.3,4,280,Supplier A,0.9,4.56
+24/06/2025,7,Eggs,Non-Veg,Poultry,pieces,16.17,3.13,2,4,6,Supplier C,0.87,2.96
+24/06/2025,8,Rice,Veg,Grain,kg,21.48,3.16,4.63,3,70,Supplier A,1.2,0.76
+24/06/2025,9,Sugar,Veg,Grocery,kg,14.59,8.16,3.23,4,50,Supplier A,1.44,4.2
+24/06/2025,10,Milk,Veg,Dairy,liter,7.7,9.89,1,2,50,Supplier A,1.39,0.93
+25/06/2025,1,Paneer,Veg,Dairy,kg,11.66,4.59,1.99,3,450,Supplier A,0.84,2
+25/06/2025,2,Tomato,Veg,Vegetable,kg,19.05,3.03,2.01,1,40,Supplier C,1.09,0.57
+25/06/2025,3,Onion,Veg,Vegetable,kg,23.23,6.26,4.39,3,35,Supplier A,1.12,3.69
+25/06/2025,4,Chicken,Non-Veg,Meat,kg,13.3,3.99,1.51,4,250,Supplier C,0.92,2.89
+25/06/2025,5,Mutton,Non-Veg,Meat,kg,10.32,8.46,0.65,3,600,Supplier A,0.81,3.16
+25/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,11.16,9.73,3.49,1,280,Supplier B,1.4,2.79
+25/06/2025,7,Eggs,Non-Veg,Poultry,pieces,20.53,7.17,8,1,6,Supplier C,1.1,1.99
+25/06/2025,8,Rice,Veg,Grain,kg,14.34,6.28,4.1,1,70,Supplier C,1.13,0.18
+25/06/2025,9,Sugar,Veg,Grocery,kg,9.03,8.43,3.04,3,50,Supplier A,1.17,2.64
+25/06/2025,10,Milk,Veg,Dairy,liter,12.01,6.92,1,3,50,Supplier C,1.03,0.51
+26/06/2025,1,Paneer,Veg,Dairy,kg,17.14,4.91,0.84,3,450,Supplier A,1.09,3.22
+26/06/2025,2,Tomato,Veg,Vegetable,kg,7.95,8.01,0.61,1,40,Supplier A,1.19,2.04
+26/06/2025,3,Onion,Veg,Vegetable,kg,9.58,6.54,1.64,4,35,Supplier C,1.36,0.52
+26/06/2025,4,Chicken,Non-Veg,Meat,kg,16.09,4.67,1.3,2,250,Supplier C,1.49,4.03
+26/06/2025,5,Mutton,Non-Veg,Meat,kg,20.31,9.74,3.21,4,600,Supplier A,0.94,3.34
+26/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,20.27,3.09,1.82,3,280,Supplier A,1.39,3.68
+26/06/2025,7,Eggs,Non-Veg,Poultry,pieces,16.75,5.95,3,2,6,Supplier B,1.24,4.55
+26/06/2025,8,Rice,Veg,Grain,kg,19.39,5.54,2.01,3,70,Supplier B,1.24,1.34
+26/06/2025,9,Sugar,Veg,Grocery,kg,15.62,6.05,2.34,4,50,Supplier A,1.48,1.1
+26/06/2025,10,Milk,Veg,Dairy,liter,14.71,6.96,8,3,50,Supplier C,1.36,4.47
+27/06/2025,1,Paneer,Veg,Dairy,kg,7.75,4.88,2.41,4,450,Supplier C,1.08,3.49
+27/06/2025,2,Tomato,Veg,Vegetable,kg,16.16,5.95,1.48,2,40,Supplier B,0.92,2.63
+27/06/2025,3,Onion,Veg,Vegetable,kg,7.01,9.4,1.73,1,35,Supplier C,1.15,4.08
+27/06/2025,4,Chicken,Non-Veg,Meat,kg,11.88,6.48,0.8,4,250,Supplier A,0.81,1.03
+27/06/2025,5,Mutton,Non-Veg,Meat,kg,19.62,9.12,1.12,4,600,Supplier B,1.24,1.25
+27/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,16.32,8.87,2.72,1,280,Supplier B,1.16,1.92
+27/06/2025,7,Eggs,Non-Veg,Poultry,pieces,9.49,8.17,2,3,6,Supplier B,1.34,0.45
+27/06/2025,8,Rice,Veg,Grain,kg,18.37,6.06,0.81,4,70,Supplier C,1.01,3.6
+27/06/2025,9,Sugar,Veg,Grocery,kg,15.19,7.65,3.05,2,50,Supplier A,1.14,0.68
+27/06/2025,10,Milk,Veg,Dairy,liter,17.1,4.13,4,4,50,Supplier B,1.15,0.26
+28/06/2025,1,Paneer,Veg,Dairy,kg,13.2,8.4,3.19,1,450,Supplier A,1.05,1.72
+28/06/2025,2,Tomato,Veg,Vegetable,kg,17.93,7.19,2.36,1,40,Supplier A,1.37,1.23
+28/06/2025,3,Onion,Veg,Vegetable,kg,19.52,4.91,4.1,2,35,Supplier B,1.02,0.52
+28/06/2025,4,Chicken,Non-Veg,Meat,kg,23.56,8.53,4.13,1,250,Supplier B,0.93,2.23
+28/06/2025,5,Mutton,Non-Veg,Meat,kg,21.03,8.13,2.94,1,600,Supplier C,1.31,3.8
+28/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,23.08,9.32,3.37,4,280,Supplier B,1.49,1.11
+28/06/2025,7,Eggs,Non-Veg,Poultry,pieces,26.99,6.89,7,2,6,Supplier A,0.82,4.58
+28/06/2025,8,Rice,Veg,Grain,kg,13.1,9.47,3.64,2,70,Supplier C,1.36,2.11
+28/06/2025,9,Sugar,Veg,Grocery,kg,9.67,6.19,3.85,3,50,Supplier C,0.83,4.14
+28/06/2025,10,Milk,Veg,Dairy,liter,16.45,3.84,8,2,50,Supplier B,1.17,4.42
+29/06/2025,1,Paneer,Veg,Dairy,kg,13.55,7.01,2.48,4,450,Supplier B,1.35,2.7
+29/06/2025,2,Tomato,Veg,Vegetable,kg,16.32,9.2,1.93,2,40,Supplier C,1.09,4.38
+29/06/2025,3,Onion,Veg,Vegetable,kg,22.44,3,2.58,1,35,Supplier A,1.46,2.64
+29/06/2025,4,Chicken,Non-Veg,Meat,kg,24.06,5.45,4.09,2,250,Supplier A,0.83,0.44
+29/06/2025,5,Mutton,Non-Veg,Meat,kg,16.37,4.9,2.66,1,600,Supplier A,1.09,3.84
+29/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,18.46,4.67,2.4,3,280,Supplier C,1.01,2.34
+29/06/2025,7,Eggs,Non-Veg,Poultry,pieces,11.44,4.64,2,1,6,Supplier B,1.44,1.39
+29/06/2025,8,Rice,Veg,Grain,kg,7.34,5.74,0.7,4,70,Supplier C,1.46,1.09
+29/06/2025,9,Sugar,Veg,Grocery,kg,10.38,5.92,4.04,4,50,Supplier C,1.22,4.42
+29/06/2025,10,Milk,Veg,Dairy,liter,9.51,9.94,2,3,50,Supplier C,1.39,2.01
+30/06/2025,1,Paneer,Veg,Dairy,kg,19,3.84,1.54,3,450,Supplier B,0.95,0.88
+30/06/2025,2,Tomato,Veg,Vegetable,kg,18.03,5.45,1.34,1,40,Supplier C,0.95,3.15
+30/06/2025,3,Onion,Veg,Vegetable,kg,16.79,6.68,2.83,3,35,Supplier A,1.33,1.98
+30/06/2025,4,Chicken,Non-Veg,Meat,kg,10.94,8.71,3.63,2,250,Supplier C,1.32,3.11
+30/06/2025,5,Mutton,Non-Veg,Meat,kg,19.08,9.02,0.66,3,600,Supplier C,0.99,4.39
+30/06/2025,6,Rohu Fish,Non-Veg,Fish,kg,19.41,9.69,1.08,4,280,Supplier C,1.03,0.18
+30/06/2025,7,Eggs,Non-Veg,Poultry,pieces,22.26,3.61,9,4,6,Supplier C,0.8,1.26
+30/06/2025,8,Rice,Veg,Grain,kg,9.36,6.73,3.63,1,70,Supplier A,1.28,1.1
+30/06/2025,9,Sugar,Veg,Grocery,kg,18.61,6.47,0.84,4,50,Supplier A,1.43,2.58
+30/06/2025,10,Milk,Veg,Dairy,liter,13.22,7.75,3,3,50,Supplier C,1.31,4.32
+01/07/2025,1,Paneer,Veg,Dairy,kg,20.87,4.72,2.85,3,450,Supplier C,1.3,4.34
+01/07/2025,2,Tomato,Veg,Vegetable,kg,19.73,7.76,4.27,3,40,Supplier B,0.93,3.49
+01/07/2025,3,Onion,Veg,Vegetable,kg,23.89,6.26,4.47,3,35,Supplier A,0.89,4.13
+01/07/2025,4,Chicken,Non-Veg,Meat,kg,18.16,4.13,2.01,4,250,Supplier C,1.33,2.78
+01/07/2025,5,Mutton,Non-Veg,Meat,kg,9.56,3.59,1.66,3,600,Supplier B,1.24,4.91
+01/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,16.18,6.78,1.67,3,280,Supplier A,1,0.64
+01/07/2025,7,Eggs,Non-Veg,Poultry,pieces,20.12,9.74,7,3,6,Supplier B,0.93,1.96
+01/07/2025,8,Rice,Veg,Grain,kg,20.72,4.22,3.89,4,70,Supplier C,1.01,0.34
+01/07/2025,9,Sugar,Veg,Grocery,kg,9.7,7.08,3.69,1,50,Supplier A,0.85,0.29
+01/07/2025,10,Milk,Veg,Dairy,liter,20.07,9.81,2,1,50,Supplier A,1.25,2.23
+02/07/2025,1,Paneer,Veg,Dairy,kg,13.92,3.46,3.17,1,450,Supplier B,1.14,1.62
+02/07/2025,2,Tomato,Veg,Vegetable,kg,19.22,6.12,3.97,2,40,Supplier A,1.46,2.34
+02/07/2025,3,Onion,Veg,Vegetable,kg,18.77,6.69,0.96,1,35,Supplier B,0.95,3.47
+02/07/2025,4,Chicken,Non-Veg,Meat,kg,16.08,7.58,0.87,3,250,Supplier B,1.47,4.34
+02/07/2025,5,Mutton,Non-Veg,Meat,kg,16.61,9.37,0.64,1,600,Supplier A,1.08,3.19
+02/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,21.49,5.87,1.73,4,280,Supplier C,1.32,3.62
+02/07/2025,7,Eggs,Non-Veg,Poultry,pieces,8.47,7.56,3,4,6,Supplier A,1.13,2.81
+02/07/2025,8,Rice,Veg,Grain,kg,10.33,4.43,2.94,1,70,Supplier A,1.34,3.88
+02/07/2025,9,Sugar,Veg,Grocery,kg,20.72,7.38,4.3,4,50,Supplier A,1.44,1.47
+02/07/2025,10,Milk,Veg,Dairy,liter,10.78,6.23,3,2,50,Supplier B,0.89,0.59
+03/07/2025,1,Paneer,Veg,Dairy,kg,15.04,4.4,3.59,1,450,Supplier A,1.26,0.8
+03/07/2025,2,Tomato,Veg,Vegetable,kg,15.82,6.03,1.97,4,40,Supplier B,0.81,2.28
+03/07/2025,3,Onion,Veg,Vegetable,kg,11.72,6.36,0.83,3,35,Supplier B,1.26,3.61
+03/07/2025,4,Chicken,Non-Veg,Meat,kg,23.2,9.35,3.91,3,250,Supplier C,0.87,2.4
+03/07/2025,5,Mutton,Non-Veg,Meat,kg,21.39,4,1.59,4,600,Supplier A,0.95,2.41
+03/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,18.7,9.59,2.06,1,280,Supplier A,0.86,2.59
+03/07/2025,7,Eggs,Non-Veg,Poultry,pieces,18.37,5.5,1,3,6,Supplier B,1.2,0.66
+03/07/2025,8,Rice,Veg,Grain,kg,20.61,4.4,3.6,3,70,Supplier A,1.47,3.35
+03/07/2025,9,Sugar,Veg,Grocery,kg,19.5,7.16,1.06,1,50,Supplier A,1.18,0.26
+03/07/2025,10,Milk,Veg,Dairy,liter,21.03,9.63,2,4,50,Supplier A,1.04,4.01
+04/07/2025,1,Paneer,Veg,Dairy,kg,10.37,9.26,4.17,4,450,Supplier B,1.35,2.99
+04/07/2025,2,Tomato,Veg,Vegetable,kg,8.27,4.15,2.66,2,40,Supplier A,0.84,0.41
+04/07/2025,3,Onion,Veg,Vegetable,kg,9,9.1,1.61,2,35,Supplier A,1.13,1.65
+04/07/2025,4,Chicken,Non-Veg,Meat,kg,21.93,6.04,3.85,4,250,Supplier B,1.19,2.49
+04/07/2025,5,Mutton,Non-Veg,Meat,kg,12.17,9.97,3.74,1,600,Supplier B,0.86,2.47
+04/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,10.62,5.93,2.31,3,280,Supplier B,1.12,1.29
+04/07/2025,7,Eggs,Non-Veg,Poultry,pieces,20.91,8.2,5,4,6,Supplier C,1.31,3.14
+04/07/2025,8,Rice,Veg,Grain,kg,16.52,6.8,3.95,3,70,Supplier C,1.11,2.89
+04/07/2025,9,Sugar,Veg,Grocery,kg,16.06,9.11,3.76,2,50,Supplier B,1.26,3.96
+04/07/2025,10,Milk,Veg,Dairy,liter,16.89,9.39,3,4,50,Supplier C,1.13,1.92
+05/07/2025,1,Paneer,Veg,Dairy,kg,12.8,8.43,4.26,4,450,Supplier B,0.93,4.55
+05/07/2025,2,Tomato,Veg,Vegetable,kg,21.14,4.27,1.57,1,40,Supplier C,1.11,0.35
+05/07/2025,3,Onion,Veg,Vegetable,kg,12.02,7.15,0.94,3,35,Supplier C,1.22,1.8
+05/07/2025,4,Chicken,Non-Veg,Meat,kg,12.11,9.79,1.24,2,250,Supplier A,0.81,4.29
+05/07/2025,5,Mutton,Non-Veg,Meat,kg,17.13,5.78,3.15,3,600,Supplier A,0.97,2.27
+05/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,8.38,6.64,0.83,2,280,Supplier A,0.9,3.35
+05/07/2025,7,Eggs,Non-Veg,Poultry,pieces,13.73,7.32,5,1,6,Supplier B,1.05,1.26
+05/07/2025,8,Rice,Veg,Grain,kg,16.29,5.5,2.21,4,70,Supplier B,1.39,2.37
+05/07/2025,9,Sugar,Veg,Grocery,kg,17.91,9.08,4.13,4,50,Supplier B,0.82,2.7
+05/07/2025,10,Milk,Veg,Dairy,liter,8.84,4.62,2,2,50,Supplier B,0.89,0.2
+06/07/2025,1,Paneer,Veg,Dairy,kg,21.54,5.21,2.53,1,450,Supplier A,1.28,2.92
+06/07/2025,2,Tomato,Veg,Vegetable,kg,14.49,7.8,2.29,2,40,Supplier A,1.25,4.76
+06/07/2025,3,Onion,Veg,Vegetable,kg,16.23,6.61,4.41,2,35,Supplier B,1.17,1.71
+06/07/2025,4,Chicken,Non-Veg,Meat,kg,8.06,4,1.07,2,250,Supplier B,1.27,1.01
+06/07/2025,5,Mutton,Non-Veg,Meat,kg,11.27,7.71,4.86,4,600,Supplier A,1.47,1.17
+06/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,16.57,9.85,1.65,3,280,Supplier C,1.15,3.42
+06/07/2025,7,Eggs,Non-Veg,Poultry,pieces,18.46,9.05,1,1,6,Supplier A,1.45,0.15
+06/07/2025,8,Rice,Veg,Grain,kg,18.75,4.51,3.6,4,70,Supplier B,1.27,4.13
+06/07/2025,9,Sugar,Veg,Grocery,kg,13.33,4.12,3.1,4,50,Supplier A,1.48,0.24
+06/07/2025,10,Milk,Veg,Dairy,liter,28.9,8.27,9,1,50,Supplier C,1.32,2.84
+07/07/2025,1,Paneer,Veg,Dairy,kg,15.51,5.29,4.45,2,450,Supplier C,1.43,2.19
+07/07/2025,2,Tomato,Veg,Vegetable,kg,14.21,9.08,4.45,1,40,Supplier C,1.18,0.6
+07/07/2025,3,Onion,Veg,Vegetable,kg,10.4,5.57,0.53,3,35,Supplier A,1.07,2.82
+07/07/2025,4,Chicken,Non-Veg,Meat,kg,16.92,6.82,2.97,3,250,Supplier C,0.85,1.14
+07/07/2025,5,Mutton,Non-Veg,Meat,kg,18.24,7.34,3.22,2,600,Supplier B,1.18,2.5
+07/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,22.49,9.4,4.78,1,280,Supplier C,1.07,1.71
+07/07/2025,7,Eggs,Non-Veg,Poultry,pieces,14.9,4.72,2,4,6,Supplier B,1.34,3.04
+07/07/2025,8,Rice,Veg,Grain,kg,19.93,9.69,4.16,1,70,Supplier B,1.1,4.11
+07/07/2025,9,Sugar,Veg,Grocery,kg,10.61,9.68,4.54,4,50,Supplier C,0.84,4.64
+07/07/2025,10,Milk,Veg,Dairy,liter,17.19,4.36,5,2,50,Supplier B,0.98,2.43
+08/07/2025,1,Paneer,Veg,Dairy,kg,11.39,8.62,1.78,3,450,Supplier B,0.86,2.9
+08/07/2025,2,Tomato,Veg,Vegetable,kg,14.73,9.84,3.73,2,40,Supplier B,0.93,0.61
+08/07/2025,3,Onion,Veg,Vegetable,kg,11.29,6.68,3.57,3,35,Supplier C,1.36,1.48
+08/07/2025,4,Chicken,Non-Veg,Meat,kg,20.1,5.97,1.33,2,250,Supplier A,1.19,4.03
+08/07/2025,5,Mutton,Non-Veg,Meat,kg,15.2,9.66,0.7,3,600,Supplier C,1.16,3.19
+08/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,20.08,7.53,3.17,4,280,Supplier C,1.39,2.06
+08/07/2025,7,Eggs,Non-Veg,Poultry,pieces,24.55,6.9,8,3,6,Supplier B,0.99,3.9
+08/07/2025,8,Rice,Veg,Grain,kg,15.56,7.67,4.2,2,70,Supplier A,0.9,3.83
+08/07/2025,9,Sugar,Veg,Grocery,kg,9.7,4.65,2.41,4,50,Supplier C,0.95,4.31
+08/07/2025,10,Milk,Veg,Dairy,liter,8.68,5.19,1,3,50,Supplier A,1.18,3.04
+09/07/2025,1,Paneer,Veg,Dairy,kg,12.4,7.16,1.54,2,450,Supplier B,0.99,0.71
+09/07/2025,2,Tomato,Veg,Vegetable,kg,18.33,6.1,3.19,1,40,Supplier B,1.28,3.59
+09/07/2025,3,Onion,Veg,Vegetable,kg,11.89,3.73,4.96,2,35,Supplier A,1.43,1.69
+09/07/2025,4,Chicken,Non-Veg,Meat,kg,12.95,7.52,3.98,4,250,Supplier B,1.03,0.96
+09/07/2025,5,Mutton,Non-Veg,Meat,kg,11.84,3.49,1.52,1,600,Supplier C,1.27,4.16
+09/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,15.41,4.9,0.81,4,280,Supplier B,1.17,3.25
+09/07/2025,7,Eggs,Non-Veg,Poultry,pieces,10.85,3.37,3,4,6,Supplier A,1.19,3.31
+09/07/2025,8,Rice,Veg,Grain,kg,15.77,3.42,3.79,4,70,Supplier C,1.47,0.44
+09/07/2025,9,Sugar,Veg,Grocery,kg,19.68,4.19,3.36,2,50,Supplier B,1.12,0.48
+09/07/2025,10,Milk,Veg,Dairy,liter,10.51,9.87,1,3,50,Supplier B,0.96,4.64
+10/07/2025,1,Paneer,Veg,Dairy,kg,9.59,9.95,2.3,4,450,Supplier B,0.97,3.84
+10/07/2025,2,Tomato,Veg,Vegetable,kg,9.91,4.8,3.52,4,40,Supplier B,0.89,3.78
+10/07/2025,3,Onion,Veg,Vegetable,kg,20.95,7.96,4.22,2,35,Supplier B,0.96,0.59
+10/07/2025,4,Chicken,Non-Veg,Meat,kg,12.75,5.42,2.04,1,250,Supplier B,1.01,2.77
+10/07/2025,5,Mutton,Non-Veg,Meat,kg,14,7.2,2.29,3,600,Supplier C,1.35,0.81
+10/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,16.59,5.74,3.09,4,280,Supplier C,0.88,4.65
+10/07/2025,7,Eggs,Non-Veg,Poultry,pieces,16.42,7.72,2,2,6,Supplier B,1.36,4.34
+10/07/2025,8,Rice,Veg,Grain,kg,13.63,3.57,4.06,1,70,Supplier C,0.91,0.11
+10/07/2025,9,Sugar,Veg,Grocery,kg,20.87,7.01,1.51,2,50,Supplier B,0.89,4.11
+10/07/2025,10,Milk,Veg,Dairy,liter,15.71,7.24,6,1,50,Supplier A,1.34,3.03
+11/07/2025,1,Paneer,Veg,Dairy,kg,13.83,5.79,1.29,1,450,Supplier C,0.89,3.33
+11/07/2025,2,Tomato,Veg,Vegetable,kg,15.24,4.63,2.65,1,40,Supplier B,1.48,2.75
+11/07/2025,3,Onion,Veg,Vegetable,kg,12.13,6.54,2.45,2,35,Supplier B,1.4,1.39
+11/07/2025,4,Chicken,Non-Veg,Meat,kg,5.77,7.22,0.5,3,250,Supplier A,0.84,0.76
+11/07/2025,5,Mutton,Non-Veg,Meat,kg,15.91,3.41,4.01,3,600,Supplier C,1.23,3.77
+11/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,13.3,4.19,1.84,1,280,Supplier B,1.01,0.61
+11/07/2025,7,Eggs,Non-Veg,Poultry,pieces,10.67,7.84,3,1,6,Supplier B,1.5,2.55
+11/07/2025,8,Rice,Veg,Grain,kg,18.39,5.14,4.16,4,70,Supplier A,1.39,3.28
+11/07/2025,9,Sugar,Veg,Grocery,kg,20.64,5.83,3.76,4,50,Supplier C,1.06,0.97
+11/07/2025,10,Milk,Veg,Dairy,liter,23.41,8.14,6,2,50,Supplier C,0.97,4.82
+12/07/2025,1,Paneer,Veg,Dairy,kg,12.38,8.53,1.1,1,450,Supplier C,0.9,3.8
+12/07/2025,2,Tomato,Veg,Vegetable,kg,11.14,3.08,2.91,2,40,Supplier A,0.94,3.15
+12/07/2025,3,Onion,Veg,Vegetable,kg,6.43,5.6,0.79,1,35,Supplier A,1.12,2.74
+12/07/2025,4,Chicken,Non-Veg,Meat,kg,10.77,6.42,4.3,4,250,Supplier A,0.97,4.32
+12/07/2025,5,Mutton,Non-Veg,Meat,kg,20.59,7.3,3.43,1,600,Supplier C,1.35,2.3
+12/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,23.84,8.51,4.51,1,280,Supplier C,1.37,4.71
+12/07/2025,7,Eggs,Non-Veg,Poultry,pieces,18.61,3.27,1,4,6,Supplier A,1.38,3.91
+12/07/2025,8,Rice,Veg,Grain,kg,13.53,6.15,2.73,1,70,Supplier C,0.85,3.07
+12/07/2025,9,Sugar,Veg,Grocery,kg,10.08,8.16,2.83,1,50,Supplier C,0.83,2.22
+12/07/2025,10,Milk,Veg,Dairy,liter,14.27,8.01,8,1,50,Supplier C,0.87,4.01
+13/07/2025,1,Paneer,Veg,Dairy,kg,13.29,5.71,0.66,3,450,Supplier B,1.04,1.48
+13/07/2025,2,Tomato,Veg,Vegetable,kg,18.91,4.3,3.99,3,40,Supplier A,1.18,2.06
+13/07/2025,3,Onion,Veg,Vegetable,kg,10.27,5.97,4.24,3,35,Supplier C,1.48,0.41
+13/07/2025,4,Chicken,Non-Veg,Meat,kg,18.37,7.37,1.83,2,250,Supplier C,0.81,3.34
+13/07/2025,5,Mutton,Non-Veg,Meat,kg,10.56,3.48,1.65,1,600,Supplier A,0.83,2.65
+13/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,21.84,5.05,4.86,4,280,Supplier B,1.14,0.57
+13/07/2025,7,Eggs,Non-Veg,Poultry,pieces,8.92,5.37,2,4,6,Supplier B,0.87,2.99
+13/07/2025,8,Rice,Veg,Grain,kg,15.44,5.72,2.19,2,70,Supplier A,0.97,4.72
+13/07/2025,9,Sugar,Veg,Grocery,kg,9.01,9.21,1.05,4,50,Supplier A,1.27,4.96
+13/07/2025,10,Milk,Veg,Dairy,liter,25.19,4.81,7,3,50,Supplier C,1.33,1.26
+14/07/2025,1,Paneer,Veg,Dairy,kg,20.2,8.1,2.57,3,450,Supplier A,0.84,0.9
+14/07/2025,2,Tomato,Veg,Vegetable,kg,18.24,4.89,1.94,4,40,Supplier B,0.92,0.22
+14/07/2025,3,Onion,Veg,Vegetable,kg,16.98,8.72,1.09,3,35,Supplier C,0.91,2.44
+14/07/2025,4,Chicken,Non-Veg,Meat,kg,13.24,8.31,2.04,1,250,Supplier B,1.01,2.54
+14/07/2025,5,Mutton,Non-Veg,Meat,kg,18.37,9.11,3.04,3,600,Supplier A,1.1,4.39
+14/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,14.59,8.68,1.22,4,280,Supplier B,1.49,3.63
+14/07/2025,7,Eggs,Non-Veg,Poultry,pieces,15.91,9.16,8,2,6,Supplier A,1.19,1.02
+14/07/2025,8,Rice,Veg,Grain,kg,18.04,4.32,3.8,1,70,Supplier C,1.18,1.88
+14/07/2025,9,Sugar,Veg,Grocery,kg,20.58,8.88,2.86,4,50,Supplier B,0.94,3.73
+14/07/2025,10,Milk,Veg,Dairy,liter,18.38,7.75,2,4,50,Supplier C,1.01,0.74
+15/07/2025,1,Paneer,Veg,Dairy,kg,24.39,5.58,4.44,1,450,Supplier C,1.35,3.22
+15/07/2025,2,Tomato,Veg,Vegetable,kg,8.55,7.64,1.48,2,40,Supplier A,0.8,3.48
+15/07/2025,3,Onion,Veg,Vegetable,kg,13.62,8.56,3.29,4,35,Supplier A,1.41,2.01
+15/07/2025,4,Chicken,Non-Veg,Meat,kg,18.65,3.73,2.8,2,250,Supplier C,1.19,2.81
+15/07/2025,5,Mutton,Non-Veg,Meat,kg,18.37,8.63,3.22,3,600,Supplier C,1.03,0.11
+15/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,10.59,7.87,3.36,4,280,Supplier C,1.3,3.92
+15/07/2025,7,Eggs,Non-Veg,Poultry,pieces,16.76,6.08,4,4,6,Supplier C,1.31,0.61
+15/07/2025,8,Rice,Veg,Grain,kg,12.13,3.44,1.56,4,70,Supplier A,1.5,3.68
+15/07/2025,9,Sugar,Veg,Grocery,kg,19.34,5.95,4.7,4,50,Supplier B,0.92,2.48
+15/07/2025,10,Milk,Veg,Dairy,liter,25.87,8.23,6,3,50,Supplier B,1.21,2.86
+16/07/2025,1,Paneer,Veg,Dairy,kg,11.76,5.34,1.33,1,450,Supplier B,1.21,3.5
+16/07/2025,2,Tomato,Veg,Vegetable,kg,18.61,9.51,3.14,3,40,Supplier C,0.98,4.7
+16/07/2025,3,Onion,Veg,Vegetable,kg,20.52,8.89,2.43,1,35,Supplier A,1.1,2.4
+16/07/2025,4,Chicken,Non-Veg,Meat,kg,20.31,7.42,4.72,2,250,Supplier B,1.15,3.64
+16/07/2025,5,Mutton,Non-Veg,Meat,kg,18.41,8.36,2.47,2,600,Supplier C,0.89,1.13
+16/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,21.13,6.3,2.29,1,280,Supplier A,0.84,0.34
+16/07/2025,7,Eggs,Non-Veg,Poultry,pieces,14.93,4.73,6,4,6,Supplier C,1.48,3.94
+16/07/2025,8,Rice,Veg,Grain,kg,13.6,8.91,2.17,2,70,Supplier B,1.14,0.33
+16/07/2025,9,Sugar,Veg,Grocery,kg,6.59,9.35,0.65,1,50,Supplier C,1.02,1.73
+16/07/2025,10,Milk,Veg,Dairy,liter,13.3,4.66,7,4,50,Supplier A,1.47,3.32
+17/07/2025,1,Paneer,Veg,Dairy,kg,22.07,3.37,3.02,4,450,Supplier A,1.24,3.94
+17/07/2025,2,Tomato,Veg,Vegetable,kg,22.42,4.01,2.73,3,40,Supplier C,1.2,0.99
+17/07/2025,3,Onion,Veg,Vegetable,kg,22.17,7.26,2.59,1,35,Supplier C,0.82,0.92
+17/07/2025,4,Chicken,Non-Veg,Meat,kg,15.01,3.62,3.74,2,250,Supplier C,1.17,2.81
+17/07/2025,5,Mutton,Non-Veg,Meat,kg,18.92,8.06,1.02,1,600,Supplier B,1.18,3.96
+17/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,11.65,8.93,3.26,2,280,Supplier A,1.46,0.83
+17/07/2025,7,Eggs,Non-Veg,Poultry,pieces,24.04,6.24,9,4,6,Supplier B,1.32,2.3
+17/07/2025,8,Rice,Veg,Grain,kg,18.61,3.78,1.81,3,70,Supplier C,0.84,2.3
+17/07/2025,9,Sugar,Veg,Grocery,kg,12.06,4.81,4.04,4,50,Supplier A,1.33,2.72
+17/07/2025,10,Milk,Veg,Dairy,liter,16.79,4.43,4,1,50,Supplier A,0.91,3.3
+18/07/2025,1,Paneer,Veg,Dairy,kg,20.85,6.92,1.65,4,450,Supplier A,0.82,3.86
+18/07/2025,2,Tomato,Veg,Vegetable,kg,12.75,9.36,0.79,1,40,Supplier B,1.36,1.95
+18/07/2025,3,Onion,Veg,Vegetable,kg,13.95,5.78,2.17,3,35,Supplier A,1.48,3.88
+18/07/2025,4,Chicken,Non-Veg,Meat,kg,14.27,5.01,1.42,4,250,Supplier A,0.99,3.79
+18/07/2025,5,Mutton,Non-Veg,Meat,kg,16.55,4.37,1.91,2,600,Supplier B,0.91,2.67
+18/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,20.53,5.22,3.63,3,280,Supplier A,1.43,1.82
+18/07/2025,7,Eggs,Non-Veg,Poultry,pieces,20.61,7.19,8,3,6,Supplier A,1.43,0.92
+18/07/2025,8,Rice,Veg,Grain,kg,10.72,6.08,3.44,2,70,Supplier C,1.4,4.84
+18/07/2025,9,Sugar,Veg,Grocery,kg,17.13,5.24,1.03,1,50,Supplier A,1.49,2.09
+18/07/2025,10,Milk,Veg,Dairy,liter,20.88,5.26,5,4,50,Supplier C,1.1,4.41
+19/07/2025,1,Paneer,Veg,Dairy,kg,6.42,6.92,1.23,1,450,Supplier B,1.38,0.15
+19/07/2025,2,Tomato,Veg,Vegetable,kg,12.13,9.81,1.44,4,40,Supplier A,1.37,4.29
+19/07/2025,3,Onion,Veg,Vegetable,kg,18.58,5.2,2.93,3,35,Supplier A,1.26,4.51
+19/07/2025,4,Chicken,Non-Veg,Meat,kg,10.72,8.73,1.91,4,250,Supplier B,0.92,1.68
+19/07/2025,5,Mutton,Non-Veg,Meat,kg,21.09,3.7,3.7,1,600,Supplier A,1.43,2.1
+19/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,11.7,7.3,3.83,3,280,Supplier B,1.05,3.1
+19/07/2025,7,Eggs,Non-Veg,Poultry,pieces,22.09,8.91,5,3,6,Supplier C,0.89,3.17
+19/07/2025,8,Rice,Veg,Grain,kg,13.42,7.8,3.54,4,70,Supplier C,0.92,3.41
+19/07/2025,9,Sugar,Veg,Grocery,kg,23.33,3.51,3.45,4,50,Supplier C,1.29,3.21
+19/07/2025,10,Milk,Veg,Dairy,liter,17.23,5.52,9,1,50,Supplier C,1.01,0.17
+20/07/2025,1,Paneer,Veg,Dairy,kg,22.51,9.1,3.44,3,450,Supplier A,0.84,4.04
+20/07/2025,2,Tomato,Veg,Vegetable,kg,19.3,9.12,4.54,3,40,Supplier A,0.88,2.8
+20/07/2025,3,Onion,Veg,Vegetable,kg,14.42,9.05,2.51,4,35,Supplier A,1.09,0.64
+20/07/2025,4,Chicken,Non-Veg,Meat,kg,16.3,3.13,4.11,4,250,Supplier C,1.44,3.7
+20/07/2025,5,Mutton,Non-Veg,Meat,kg,19.64,5.05,1.76,3,600,Supplier A,1.29,4.13
+20/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,24.01,7.35,4.28,1,280,Supplier C,1.38,1.52
+20/07/2025,7,Eggs,Non-Veg,Poultry,pieces,21.09,3.79,3,2,6,Supplier B,0.85,0.6
+20/07/2025,8,Rice,Veg,Grain,kg,7.37,6.97,1.68,4,70,Supplier A,1.22,1.51
+20/07/2025,9,Sugar,Veg,Grocery,kg,11.34,8.2,1.84,4,50,Supplier C,1.41,0.32
+20/07/2025,10,Milk,Veg,Dairy,liter,17.02,7.15,2,1,50,Supplier B,1.24,4.95
+21/07/2025,1,Paneer,Veg,Dairy,kg,20.46,5,2.89,4,450,Supplier C,1.5,2.91
+21/07/2025,2,Tomato,Veg,Vegetable,kg,17.17,3.45,4.35,4,40,Supplier C,1.14,1.1
+21/07/2025,3,Onion,Veg,Vegetable,kg,16.7,3.23,3.82,3,35,Supplier B,1.42,4.15
+21/07/2025,4,Chicken,Non-Veg,Meat,kg,15.83,6.01,3.07,4,250,Supplier B,1.13,4.55
+21/07/2025,5,Mutton,Non-Veg,Meat,kg,11.23,4.15,1.12,2,600,Supplier C,1.24,3.04
+21/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,18.7,4.66,3.16,3,280,Supplier A,0.96,0.66
+21/07/2025,7,Eggs,Non-Veg,Poultry,pieces,17.78,9.65,3,2,6,Supplier B,1.49,2.36
+21/07/2025,8,Rice,Veg,Grain,kg,12.81,9.24,1.71,2,70,Supplier B,1.13,1.81
+21/07/2025,9,Sugar,Veg,Grocery,kg,7.81,4.94,0.71,1,50,Supplier A,1.13,2.25
+21/07/2025,10,Milk,Veg,Dairy,liter,10.94,7.28,3,1,50,Supplier B,1.21,2.37
+22/07/2025,1,Paneer,Veg,Dairy,kg,20.73,3.35,2.92,4,450,Supplier B,0.88,0.18
+22/07/2025,2,Tomato,Veg,Vegetable,kg,19.06,7,2.02,2,40,Supplier B,0.83,1.98
+22/07/2025,3,Onion,Veg,Vegetable,kg,19,4.99,1.75,1,35,Supplier C,1.04,0.57
+22/07/2025,4,Chicken,Non-Veg,Meat,kg,20.89,6.45,2.78,3,250,Supplier A,1.12,0.22
+22/07/2025,5,Mutton,Non-Veg,Meat,kg,12.16,5.73,4.68,3,600,Supplier B,1.44,2.06
+22/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,17.83,5.17,3.71,1,280,Supplier B,1.47,3.59
+22/07/2025,7,Eggs,Non-Veg,Poultry,pieces,10.02,7.45,5,3,6,Supplier A,1.38,3.59
+22/07/2025,8,Rice,Veg,Grain,kg,18.75,4.8,0.68,4,70,Supplier C,1.12,1.92
+22/07/2025,9,Sugar,Veg,Grocery,kg,8.98,5.93,2.16,4,50,Supplier C,1.08,4.5
+22/07/2025,10,Milk,Veg,Dairy,liter,13.32,9.59,3,3,50,Supplier B,1.25,3.23
+23/07/2025,1,Paneer,Veg,Dairy,kg,18.48,6.52,4.5,3,450,Supplier B,1.23,4.57
+23/07/2025,2,Tomato,Veg,Vegetable,kg,20.29,3.84,4.43,2,40,Supplier A,1.38,2.65
+23/07/2025,3,Onion,Veg,Vegetable,kg,22.26,7.86,4.96,4,35,Supplier B,1.14,1.48
+23/07/2025,4,Chicken,Non-Veg,Meat,kg,8.76,3.86,3.1,1,250,Supplier C,1.13,1.08
+23/07/2025,5,Mutton,Non-Veg,Meat,kg,10.19,5.71,4.18,3,600,Supplier B,1.27,2.15
+23/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,11.33,8.52,1.74,4,280,Supplier A,1.07,1.13
+23/07/2025,7,Eggs,Non-Veg,Poultry,pieces,20.86,9.42,3,3,6,Supplier A,1.42,0.49
+23/07/2025,8,Rice,Veg,Grain,kg,11.11,3.19,0.56,4,70,Supplier B,1.06,3.44
+23/07/2025,9,Sugar,Veg,Grocery,kg,12.71,4,1.25,4,50,Supplier B,1.46,3.81
+23/07/2025,10,Milk,Veg,Dairy,liter,8.38,7.52,3,4,50,Supplier B,1.07,0.03
+24/07/2025,1,Paneer,Veg,Dairy,kg,18,3.71,4.06,4,450,Supplier C,1.06,3.03
+24/07/2025,2,Tomato,Veg,Vegetable,kg,21.3,6.18,1.48,4,40,Supplier A,1.48,0.84
+24/07/2025,3,Onion,Veg,Vegetable,kg,21.19,6.72,1.53,1,35,Supplier B,0.83,1.92
+24/07/2025,4,Chicken,Non-Veg,Meat,kg,11.46,4.12,0.64,2,250,Supplier A,0.9,1.57
+24/07/2025,5,Mutton,Non-Veg,Meat,kg,9.65,8.85,2.7,1,600,Supplier A,1.02,4.78
+24/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,18.54,8.79,4.5,1,280,Supplier A,1.22,0.44
+24/07/2025,7,Eggs,Non-Veg,Poultry,pieces,9.46,9.8,4,2,6,Supplier B,0.91,2.71
+24/07/2025,8,Rice,Veg,Grain,kg,16.12,8.33,2.99,3,70,Supplier B,1.05,4.19
+24/07/2025,9,Sugar,Veg,Grocery,kg,19.86,4.24,4.22,1,50,Supplier A,0.99,1.71
+24/07/2025,10,Milk,Veg,Dairy,liter,20.17,4.16,7,3,50,Supplier A,1.11,0.7
+25/07/2025,1,Paneer,Veg,Dairy,kg,15.65,5.81,3.32,1,450,Supplier C,1.01,3.67
+25/07/2025,2,Tomato,Veg,Vegetable,kg,18.86,6.23,1.97,3,40,Supplier B,0.83,1.98
+25/07/2025,3,Onion,Veg,Vegetable,kg,15.79,4.59,2.64,4,35,Supplier C,1.22,2.97
+25/07/2025,4,Chicken,Non-Veg,Meat,kg,13.97,3.27,2.09,2,250,Supplier C,0.89,3.95
+25/07/2025,5,Mutton,Non-Veg,Meat,kg,13.21,9.14,4.07,4,600,Supplier C,1.46,4.85
+25/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,9.22,8.28,2.81,2,280,Supplier C,1.06,2.94
+25/07/2025,7,Eggs,Non-Veg,Poultry,pieces,18.84,6.94,6,3,6,Supplier A,1.16,1.93
+25/07/2025,8,Rice,Veg,Grain,kg,16.38,9.06,2.72,2,70,Supplier A,1.11,2.28
+25/07/2025,9,Sugar,Veg,Grocery,kg,17.08,8.65,3.21,3,50,Supplier A,0.88,1
+25/07/2025,10,Milk,Veg,Dairy,liter,9.05,7.48,4,1,50,Supplier C,0.84,4.47
+26/07/2025,1,Paneer,Veg,Dairy,kg,16.2,6.57,4.48,2,450,Supplier B,1.31,1.1
+26/07/2025,2,Tomato,Veg,Vegetable,kg,22.87,3.21,3.93,3,40,Supplier B,0.89,3.46
+26/07/2025,3,Onion,Veg,Vegetable,kg,12.23,8.63,1.85,4,35,Supplier B,1.17,3.67
+26/07/2025,4,Chicken,Non-Veg,Meat,kg,23.93,4.4,4.07,2,250,Supplier A,1.01,4.14
+26/07/2025,5,Mutton,Non-Veg,Meat,kg,16.63,8.84,0.56,1,600,Supplier B,0.8,0.35
+26/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,22.05,8.66,4.72,1,280,Supplier A,1.23,4.23
+26/07/2025,7,Eggs,Non-Veg,Poultry,pieces,18.99,8.06,8,2,6,Supplier A,1.08,2.04
+26/07/2025,8,Rice,Veg,Grain,kg,11.03,3.78,0.8,4,70,Supplier B,1.29,2.89
+26/07/2025,9,Sugar,Veg,Grocery,kg,7.04,9.08,0.53,2,50,Supplier C,1.15,0.38
+26/07/2025,10,Milk,Veg,Dairy,liter,11.75,3.51,6,1,50,Supplier B,0.95,3.33
+27/07/2025,1,Paneer,Veg,Dairy,kg,15.41,5.05,4.39,4,450,Supplier A,1.43,2.03
+27/07/2025,2,Tomato,Veg,Vegetable,kg,14.1,4.58,1.95,1,40,Supplier A,0.82,1.1
+27/07/2025,3,Onion,Veg,Vegetable,kg,12.71,8.32,1.47,3,35,Supplier A,1.15,4.44
+27/07/2025,4,Chicken,Non-Veg,Meat,kg,16.31,7.37,2.52,4,250,Supplier C,1.17,3.19
+27/07/2025,5,Mutton,Non-Veg,Meat,kg,11.1,5.12,2.58,3,600,Supplier B,1.16,2.76
+27/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,17.77,4.9,1.14,3,280,Supplier B,1.42,0.79
+27/07/2025,7,Eggs,Non-Veg,Poultry,pieces,22.44,3.38,8,4,6,Supplier C,0.87,2.01
+27/07/2025,8,Rice,Veg,Grain,kg,18.1,8.01,1.35,2,70,Supplier C,0.84,3.53
+27/07/2025,9,Sugar,Veg,Grocery,kg,9.34,4.73,4.28,1,50,Supplier A,1.45,0.41
+27/07/2025,10,Milk,Veg,Dairy,liter,19.4,4.89,9,3,50,Supplier B,1.2,4.33
+28/07/2025,1,Paneer,Veg,Dairy,kg,23.72,5.96,4.58,2,450,Supplier C,1.47,1.89
+28/07/2025,2,Tomato,Veg,Vegetable,kg,16.21,6.46,0.9,1,40,Supplier C,1.39,4.65
+28/07/2025,3,Onion,Veg,Vegetable,kg,10.63,4.78,3.54,3,35,Supplier A,1.48,3.33
+28/07/2025,4,Chicken,Non-Veg,Meat,kg,23.18,7.92,3.92,2,250,Supplier C,1.13,1.34
+28/07/2025,5,Mutton,Non-Veg,Meat,kg,23.34,3.73,3.35,2,600,Supplier C,1.15,4.78
+28/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,14.32,4.46,2.45,2,280,Supplier C,0.8,3.85
+28/07/2025,7,Eggs,Non-Veg,Poultry,pieces,23.51,5.92,7,1,6,Supplier B,1.3,2.08
+28/07/2025,8,Rice,Veg,Grain,kg,20.22,8.11,2.17,2,70,Supplier A,1.27,1.08
+28/07/2025,9,Sugar,Veg,Grocery,kg,12.66,3.96,3.23,3,50,Supplier B,1.32,0.63
+28/07/2025,10,Milk,Veg,Dairy,liter,20.67,5.77,6,4,50,Supplier A,1.21,2.34
+29/07/2025,1,Paneer,Veg,Dairy,kg,6.53,7.67,0.88,1,450,Supplier C,1.16,0.56
+29/07/2025,2,Tomato,Veg,Vegetable,kg,19.23,3.1,1.7,1,40,Supplier C,1.39,4.56
+29/07/2025,3,Onion,Veg,Vegetable,kg,22.92,3.22,3.69,3,35,Supplier C,1.17,2.02
+29/07/2025,4,Chicken,Non-Veg,Meat,kg,8.33,6.25,3.18,4,250,Supplier C,1.08,0.21
+29/07/2025,5,Mutton,Non-Veg,Meat,kg,15.75,4.87,3.93,1,600,Supplier C,1.48,2.61
+29/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,6.31,8.39,1.06,2,280,Supplier B,0.93,1.84
+29/07/2025,7,Eggs,Non-Veg,Poultry,pieces,12.26,5.05,7,1,6,Supplier A,0.96,3.7
+29/07/2025,8,Rice,Veg,Grain,kg,16.95,6.98,3.39,1,70,Supplier A,1.48,3.23
+29/07/2025,9,Sugar,Veg,Grocery,kg,9.66,9.29,4.31,1,50,Supplier B,1,3.03
+29/07/2025,10,Milk,Veg,Dairy,liter,13.28,9.3,6,1,50,Supplier B,0.97,1.14
+30/07/2025,1,Paneer,Veg,Dairy,kg,18.89,6.32,2.68,2,450,Supplier C,1.49,2.91
+30/07/2025,2,Tomato,Veg,Vegetable,kg,14.54,7.56,1.58,3,40,Supplier A,0.85,4.81
+30/07/2025,3,Onion,Veg,Vegetable,kg,10.53,4.37,2.15,2,35,Supplier A,1.39,4.48
+30/07/2025,4,Chicken,Non-Veg,Meat,kg,11.06,9.87,1.92,4,250,Supplier C,1.07,3.18
+30/07/2025,5,Mutton,Non-Veg,Meat,kg,12.43,5.42,3.53,4,600,Supplier A,1.31,1.69
+30/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,8.83,7.83,2.92,2,280,Supplier A,0.81,0.74
+30/07/2025,7,Eggs,Non-Veg,Poultry,pieces,12.45,3.31,4,1,6,Supplier B,1.17,4.79
+30/07/2025,8,Rice,Veg,Grain,kg,14.1,7.76,1.59,1,70,Supplier C,1.45,3.1
+30/07/2025,9,Sugar,Veg,Grocery,kg,17.12,4.26,3.92,3,50,Supplier B,0.92,0.22
+30/07/2025,10,Milk,Veg,Dairy,liter,16.14,3.35,8,1,50,Supplier A,1.5,0.68
+31/07/2025,1,Paneer,Veg,Dairy,kg,13.75,7.61,2.87,1,450,Supplier A,1.47,0.98
+31/07/2025,2,Tomato,Veg,Vegetable,kg,20.66,9.87,4.98,1,40,Supplier C,1.12,1.1
+31/07/2025,3,Onion,Veg,Vegetable,kg,12.28,4.5,4.64,2,35,Supplier B,0.93,4.91
+31/07/2025,4,Chicken,Non-Veg,Meat,kg,22.69,9.61,4.07,3,250,Supplier A,1.47,1.98
+31/07/2025,5,Mutton,Non-Veg,Meat,kg,15.74,8.98,4.85,2,600,Supplier C,0.97,3.59
+31/07/2025,6,Rohu Fish,Non-Veg,Fish,kg,18.38,4.14,3.38,4,280,Supplier A,1.4,3.82
+31/07/2025,7,Eggs,Non-Veg,Poultry,pieces,26.53,8.49,9,4,6,Supplier A,0.96,4.63
+31/07/2025,8,Rice,Veg,Grain,kg,11.68,5.25,3.35,2,70,Supplier B,1.37,2.57
+31/07/2025,9,Sugar,Veg,Grocery,kg,10.33,5.82,1.64,4,50,Supplier A,0.88,3.31
+31/07/2025,10,Milk,Veg,Dairy,liter,16.31,9.93,9,2,50,Supplier B,0.83,4.97
+01/08/2025,1,Paneer,Veg,Dairy,kg,14.5,5.75,3.92,1,450,Supplier A,0.84,0.16
+01/08/2025,2,Tomato,Veg,Vegetable,kg,11.63,7.35,2.5,1,40,Supplier C,1.19,1.26
+01/08/2025,3,Onion,Veg,Vegetable,kg,16.96,4.68,2.11,2,35,Supplier C,1.48,4.39
+01/08/2025,4,Chicken,Non-Veg,Meat,kg,18.22,8.26,0.62,1,250,Supplier B,0.92,0.18
+01/08/2025,5,Mutton,Non-Veg,Meat,kg,13.64,9.65,4.4,1,600,Supplier C,1.19,3.6
+01/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,12.32,8.88,2.42,1,280,Supplier C,1.43,1.77
+01/08/2025,7,Eggs,Non-Veg,Poultry,pieces,24.69,5.81,7,2,6,Supplier A,1.13,3.9
+01/08/2025,8,Rice,Veg,Grain,kg,10.81,7.14,2.74,1,70,Supplier C,1.22,1.48
+01/08/2025,9,Sugar,Veg,Grocery,kg,15.19,5.55,0.65,2,50,Supplier B,1.15,4.7
+01/08/2025,10,Milk,Veg,Dairy,liter,9.43,8.79,3,3,50,Supplier C,1.29,1.66
+02/08/2025,1,Paneer,Veg,Dairy,kg,18.79,4.06,3.97,1,450,Supplier C,0.83,2.32
+02/08/2025,2,Tomato,Veg,Vegetable,kg,20.78,5.74,1.81,1,40,Supplier C,0.8,3.83
+02/08/2025,3,Onion,Veg,Vegetable,kg,15.21,3.38,2.37,2,35,Supplier A,0.94,1
+02/08/2025,4,Chicken,Non-Veg,Meat,kg,12.11,9.18,0.55,2,250,Supplier B,1.48,3.65
+02/08/2025,5,Mutton,Non-Veg,Meat,kg,16.46,8.19,1.51,1,600,Supplier C,1.23,3.8
+02/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,21.8,4.77,4.53,3,280,Supplier C,1.06,0.91
+02/08/2025,7,Eggs,Non-Veg,Poultry,pieces,17.09,4.54,6,2,6,Supplier A,1.21,1.97
+02/08/2025,8,Rice,Veg,Grain,kg,9.65,6.81,3.47,2,70,Supplier C,0.99,0.1
+02/08/2025,9,Sugar,Veg,Grocery,kg,11.86,7.4,2.83,2,50,Supplier C,1.22,1.33
+02/08/2025,10,Milk,Veg,Dairy,liter,18.48,3.91,4,1,50,Supplier A,1.16,0.51
+03/08/2025,1,Paneer,Veg,Dairy,kg,13.33,9.53,2.79,4,450,Supplier C,0.93,0.8
+03/08/2025,2,Tomato,Veg,Vegetable,kg,17.99,3.85,0.94,2,40,Supplier B,1.4,3.64
+03/08/2025,3,Onion,Veg,Vegetable,kg,18.84,4.37,1.73,1,35,Supplier B,1.27,1.07
+03/08/2025,4,Chicken,Non-Veg,Meat,kg,7.99,8.35,1.21,4,250,Supplier C,1.46,2.81
+03/08/2025,5,Mutton,Non-Veg,Meat,kg,13.44,4.14,2.73,4,600,Supplier B,1.43,1.94
+03/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,17.3,3.87,0.57,2,280,Supplier C,1.48,3.52
+03/08/2025,7,Eggs,Non-Veg,Poultry,pieces,15.52,7.93,7,3,6,Supplier A,1.17,3.53
+03/08/2025,8,Rice,Veg,Grain,kg,14.37,5.16,2.93,4,70,Supplier B,0.93,4.31
+03/08/2025,9,Sugar,Veg,Grocery,kg,17.39,5.78,4.1,3,50,Supplier C,1.37,4.4
+03/08/2025,10,Milk,Veg,Dairy,liter,18.38,5.22,4,2,50,Supplier C,1.36,3.36
+04/08/2025,1,Paneer,Veg,Dairy,kg,16,7,1.63,4,450,Supplier B,1.24,4.91
+04/08/2025,2,Tomato,Veg,Vegetable,kg,9.05,4.31,1.61,4,40,Supplier B,1.01,1.44
+04/08/2025,3,Onion,Veg,Vegetable,kg,16.41,5.34,2.09,1,35,Supplier C,1.22,4.39
+04/08/2025,4,Chicken,Non-Veg,Meat,kg,11.95,3.59,1.61,1,250,Supplier B,1.03,3.43
+04/08/2025,5,Mutton,Non-Veg,Meat,kg,11.36,9.61,0.75,1,600,Supplier C,1.31,3.92
+04/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,17.73,8.5,1.02,1,280,Supplier C,0.99,0.51
+04/08/2025,7,Eggs,Non-Veg,Poultry,pieces,21.12,9.4,2,4,6,Supplier C,1.16,0.34
+04/08/2025,8,Rice,Veg,Grain,kg,20.87,3.79,1.31,2,70,Supplier C,0.93,2.78
+04/08/2025,9,Sugar,Veg,Grocery,kg,11.19,6.64,3.12,3,50,Supplier A,0.94,1.32
+04/08/2025,10,Milk,Veg,Dairy,liter,25.1,7.41,9,4,50,Supplier B,1.48,3.28
+05/08/2025,1,Paneer,Veg,Dairy,kg,9.37,3.53,3.22,2,450,Supplier B,1.1,0.34
+05/08/2025,2,Tomato,Veg,Vegetable,kg,15.5,3.64,3.63,2,40,Supplier A,0.81,1.34
+05/08/2025,3,Onion,Veg,Vegetable,kg,13.6,7.73,4.84,1,35,Supplier C,1.21,3.36
+05/08/2025,4,Chicken,Non-Veg,Meat,kg,11.61,3.01,2.87,4,250,Supplier A,0.87,4.73
+05/08/2025,5,Mutton,Non-Veg,Meat,kg,20.37,8.16,1.2,4,600,Supplier A,1.34,0.03
+05/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,13.91,3.35,3.31,1,280,Supplier C,1.21,0.08
+05/08/2025,7,Eggs,Non-Veg,Poultry,pieces,14.13,9.58,1,2,6,Supplier C,1.39,2
+05/08/2025,8,Rice,Veg,Grain,kg,16.44,9.84,1.35,1,70,Supplier C,1.32,2.49
+05/08/2025,9,Sugar,Veg,Grocery,kg,20.32,3.59,1.97,1,50,Supplier A,0.98,2.17
+05/08/2025,10,Milk,Veg,Dairy,liter,20.58,9.97,9,4,50,Supplier A,1.25,3.07
+06/08/2025,1,Paneer,Veg,Dairy,kg,17.3,3.64,1.59,1,450,Supplier B,0.84,4.09
+06/08/2025,2,Tomato,Veg,Vegetable,kg,10.04,5.49,4.6,2,40,Supplier B,0.97,1.35
+06/08/2025,3,Onion,Veg,Vegetable,kg,12.66,8.13,0.78,2,35,Supplier A,1.22,2.99
+06/08/2025,4,Chicken,Non-Veg,Meat,kg,12.17,9.19,2.17,3,250,Supplier C,1.45,4.11
+06/08/2025,5,Mutton,Non-Veg,Meat,kg,10.95,7.32,2.95,1,600,Supplier B,1.49,1.27
+06/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,18.37,5.99,1.81,1,280,Supplier C,1.18,2.92
+06/08/2025,7,Eggs,Non-Veg,Poultry,pieces,18.98,9.41,1,1,6,Supplier C,1.35,3.33
+06/08/2025,8,Rice,Veg,Grain,kg,16.99,4.74,2.54,4,70,Supplier B,1.15,4.17
+06/08/2025,9,Sugar,Veg,Grocery,kg,10.08,8.49,2.91,2,50,Supplier C,1,4.12
+06/08/2025,10,Milk,Veg,Dairy,liter,17.02,7.13,9,3,50,Supplier C,1.14,0.28
+07/08/2025,1,Paneer,Veg,Dairy,kg,11.25,8.35,4.67,2,450,Supplier B,1.09,0.06
+07/08/2025,2,Tomato,Veg,Vegetable,kg,11.34,6.61,4.66,1,40,Supplier B,1.26,0.93
+07/08/2025,3,Onion,Veg,Vegetable,kg,21.68,7.8,4.47,3,35,Supplier B,0.81,4.03
+07/08/2025,4,Chicken,Non-Veg,Meat,kg,16.31,6.87,4.66,1,250,Supplier A,1.05,1.78
+07/08/2025,5,Mutton,Non-Veg,Meat,kg,21.07,5.15,4.23,4,600,Supplier C,1.35,4.05
+07/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,13.94,4.9,3.34,4,280,Supplier B,0.87,4.38
+07/08/2025,7,Eggs,Non-Veg,Poultry,pieces,15.16,8.8,9,3,6,Supplier C,1.4,0.97
+07/08/2025,8,Rice,Veg,Grain,kg,21.12,9.01,3.55,3,70,Supplier B,0.81,2.07
+07/08/2025,9,Sugar,Veg,Grocery,kg,13.72,5.88,1.83,4,50,Supplier B,0.96,3.47
+07/08/2025,10,Milk,Veg,Dairy,liter,18.44,8.18,7,1,50,Supplier A,1.31,3.59
+08/08/2025,1,Paneer,Veg,Dairy,kg,10.24,3.58,2.82,1,450,Supplier B,1.31,2.07
+08/08/2025,2,Tomato,Veg,Vegetable,kg,11.29,7.44,4.47,3,40,Supplier A,1.16,1.11
+08/08/2025,3,Onion,Veg,Vegetable,kg,11.91,3.4,3.23,2,35,Supplier A,1.03,1.34
+08/08/2025,4,Chicken,Non-Veg,Meat,kg,17.45,9.9,3.87,1,250,Supplier C,1.1,2.08
+08/08/2025,5,Mutton,Non-Veg,Meat,kg,18.38,7.92,2.93,1,600,Supplier B,1.03,1.02
+08/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,16.59,3.15,2.96,3,280,Supplier B,1.22,0.58
+08/08/2025,7,Eggs,Non-Veg,Poultry,pieces,14.14,7.84,7,3,6,Supplier C,1.34,0.57
+08/08/2025,8,Rice,Veg,Grain,kg,20.15,9.66,3.56,1,70,Supplier B,1.35,0.09
+08/08/2025,9,Sugar,Veg,Grocery,kg,12.92,6.92,0.81,1,50,Supplier C,1.3,1.11
+08/08/2025,10,Milk,Veg,Dairy,liter,24.97,7.88,9,4,50,Supplier B,1.37,4.18
+09/08/2025,1,Paneer,Veg,Dairy,kg,16.57,5.34,4.29,1,450,Supplier A,1.16,2.66
+09/08/2025,2,Tomato,Veg,Vegetable,kg,15.26,6.39,4.19,3,40,Supplier B,1.07,0.38
+09/08/2025,3,Onion,Veg,Vegetable,kg,22.65,4.42,4.12,4,35,Supplier C,1.14,0.21
+09/08/2025,4,Chicken,Non-Veg,Meat,kg,17.47,8.94,1.32,4,250,Supplier B,0.85,3.24
+09/08/2025,5,Mutton,Non-Veg,Meat,kg,19.25,6.03,2.19,4,600,Supplier C,0.83,4.71
+09/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,8.56,8.1,2.51,4,280,Supplier B,1.06,0.34
+09/08/2025,7,Eggs,Non-Veg,Poultry,pieces,9.68,5.45,4,4,6,Supplier B,0.95,0.04
+09/08/2025,8,Rice,Veg,Grain,kg,15.74,3.04,3.48,4,70,Supplier A,0.87,0.48
+09/08/2025,9,Sugar,Veg,Grocery,kg,14.44,5.98,0.72,2,50,Supplier A,1.33,3.91
+09/08/2025,10,Milk,Veg,Dairy,liter,22.16,8.31,7,3,50,Supplier A,1.23,3.36
+10/08/2025,1,Paneer,Veg,Dairy,kg,11.39,4.36,3.84,4,450,Supplier A,0.91,1.95
+10/08/2025,2,Tomato,Veg,Vegetable,kg,15.74,6.03,1.66,2,40,Supplier B,1.21,4.45
+10/08/2025,3,Onion,Veg,Vegetable,kg,10.7,6.32,3.35,1,35,Supplier B,1.07,3.56
+10/08/2025,4,Chicken,Non-Veg,Meat,kg,10.93,7.2,3.15,2,250,Supplier B,1.44,2.12
+10/08/2025,5,Mutton,Non-Veg,Meat,kg,10.6,3.54,2.78,2,600,Supplier C,1.11,0.67
+10/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,21.91,6.02,2.53,2,280,Supplier C,0.98,3.46
+10/08/2025,7,Eggs,Non-Veg,Poultry,pieces,22.22,4.58,6,2,6,Supplier A,0.93,1.35
+10/08/2025,8,Rice,Veg,Grain,kg,11.91,7.17,3.63,2,70,Supplier C,1.34,0.32
+10/08/2025,9,Sugar,Veg,Grocery,kg,16.12,9.88,4.2,4,50,Supplier A,1.29,0.44
+10/08/2025,10,Milk,Veg,Dairy,liter,12.49,3.22,1,3,50,Supplier A,1.09,1.32
+11/08/2025,1,Paneer,Veg,Dairy,kg,21.86,7.41,4.5,2,450,Supplier A,1.03,3.33
+11/08/2025,2,Tomato,Veg,Vegetable,kg,22.86,5.28,4.54,1,40,Supplier C,1.27,2.18
+11/08/2025,3,Onion,Veg,Vegetable,kg,17.14,8.69,0.92,1,35,Supplier C,0.87,0.34
+11/08/2025,4,Chicken,Non-Veg,Meat,kg,14.9,8.24,5,4,250,Supplier A,0.8,3.37
+11/08/2025,5,Mutton,Non-Veg,Meat,kg,16.17,5.13,2.6,1,600,Supplier C,0.82,0.65
+11/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,18.88,6.96,2.12,3,280,Supplier C,1.02,0.4
+11/08/2025,7,Eggs,Non-Veg,Poultry,pieces,11.22,8.35,6,2,6,Supplier B,1.02,3.53
+11/08/2025,8,Rice,Veg,Grain,kg,13.77,3.04,1.1,3,70,Supplier A,1.41,3.12
+11/08/2025,9,Sugar,Veg,Grocery,kg,16.85,9.93,3.14,3,50,Supplier B,1.27,3.67
+11/08/2025,10,Milk,Veg,Dairy,liter,17.43,7.18,9,4,50,Supplier C,1.06,1.9
+12/08/2025,1,Paneer,Veg,Dairy,kg,17.78,6.28,3.28,1,450,Supplier C,1.25,4.91
+12/08/2025,2,Tomato,Veg,Vegetable,kg,19.85,7.15,4.12,3,40,Supplier B,1.38,4.75
+12/08/2025,3,Onion,Veg,Vegetable,kg,20.08,3.77,2.13,3,35,Supplier A,1.15,0.84
+12/08/2025,4,Chicken,Non-Veg,Meat,kg,19.07,7.54,3.61,2,250,Supplier B,1.32,2.77
+12/08/2025,5,Mutton,Non-Veg,Meat,kg,15.36,4.43,4.15,2,600,Supplier B,1.27,2.28
+12/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,11.82,3.13,4.27,4,280,Supplier A,0.92,0.12
+12/08/2025,7,Eggs,Non-Veg,Poultry,pieces,25.04,9.73,8,3,6,Supplier B,1.47,3.2
+12/08/2025,8,Rice,Veg,Grain,kg,18.24,8.84,4.47,2,70,Supplier A,1.21,4.61
+12/08/2025,9,Sugar,Veg,Grocery,kg,13.49,3.36,3.17,4,50,Supplier C,0.96,0.33
+12/08/2025,10,Milk,Veg,Dairy,liter,15.1,9.17,1,4,50,Supplier A,1.22,3.45
+13/08/2025,1,Paneer,Veg,Dairy,kg,22.4,7.78,2.76,3,450,Supplier B,1,3.69
+13/08/2025,2,Tomato,Veg,Vegetable,kg,24.07,3.21,4.11,2,40,Supplier C,1.22,3.46
+13/08/2025,3,Onion,Veg,Vegetable,kg,22.4,8.43,3.29,2,35,Supplier C,0.85,1.68
+13/08/2025,4,Chicken,Non-Veg,Meat,kg,22.14,8.97,4.89,2,250,Supplier B,1.19,1.53
+13/08/2025,5,Mutton,Non-Veg,Meat,kg,15.29,4.18,4.05,3,600,Supplier A,0.99,2.35
+13/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,8.46,4.03,0.95,3,280,Supplier B,0.92,4.93
+13/08/2025,7,Eggs,Non-Veg,Poultry,pieces,19.6,4.95,8,4,6,Supplier A,1.24,1.04
+13/08/2025,8,Rice,Veg,Grain,kg,6.8,8.79,1.49,4,70,Supplier A,1.27,1.78
+13/08/2025,9,Sugar,Veg,Grocery,kg,8.94,8.66,0.78,3,50,Supplier C,0.85,3.88
+13/08/2025,10,Milk,Veg,Dairy,liter,15.32,3.58,8,2,50,Supplier B,1.29,4.15
+14/08/2025,1,Paneer,Veg,Dairy,kg,10.62,6.35,3.28,2,450,Supplier C,0.9,2.53
+14/08/2025,2,Tomato,Veg,Vegetable,kg,12.41,6.41,3.31,1,40,Supplier B,1.49,2.21
+14/08/2025,3,Onion,Veg,Vegetable,kg,18.01,4.97,2.28,2,35,Supplier B,1.31,2.29
+14/08/2025,4,Chicken,Non-Veg,Meat,kg,18.09,8.44,3.08,3,250,Supplier B,0.83,1
+14/08/2025,5,Mutton,Non-Veg,Meat,kg,14.51,8.36,1.07,4,600,Supplier A,0.94,1.86
+14/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,18.82,6.45,2.7,4,280,Supplier C,1.26,3.44
+14/08/2025,7,Eggs,Non-Veg,Poultry,pieces,26.9,5.85,9,3,6,Supplier A,1.09,3.49
+14/08/2025,8,Rice,Veg,Grain,kg,21.36,9.23,2.81,1,70,Supplier A,1.2,0.88
+14/08/2025,9,Sugar,Veg,Grocery,kg,15.45,7.51,3.11,4,50,Supplier A,1.45,4.85
+14/08/2025,10,Milk,Veg,Dairy,liter,12.97,8.98,6,1,50,Supplier C,0.95,1.39
+15/08/2025,1,Paneer,Veg,Dairy,kg,18.71,5,1.32,1,450,Supplier C,1.19,2.88
+15/08/2025,2,Tomato,Veg,Vegetable,kg,18.95,4.77,2.17,2,40,Supplier A,0.86,1.84
+15/08/2025,3,Onion,Veg,Vegetable,kg,20.69,8.57,3.01,2,35,Supplier A,0.82,4.94
+15/08/2025,4,Chicken,Non-Veg,Meat,kg,14.44,6.65,1.64,3,250,Supplier C,0.8,1.32
+15/08/2025,5,Mutton,Non-Veg,Meat,kg,21.31,7.39,4.42,1,600,Supplier A,0.99,1.16
+15/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,10.98,5.06,2.99,4,280,Supplier B,0.83,4.6
+15/08/2025,7,Eggs,Non-Veg,Poultry,pieces,16.11,4.67,8,3,6,Supplier A,0.8,2.95
+15/08/2025,8,Rice,Veg,Grain,kg,19.52,7.31,3.98,2,70,Supplier A,1.22,2.15
+15/08/2025,9,Sugar,Veg,Grocery,kg,21.54,5.79,5,2,50,Supplier C,1.27,2.38
+15/08/2025,10,Milk,Veg,Dairy,liter,10.68,7.53,5,3,50,Supplier B,1.44,3.08
+16/08/2025,1,Paneer,Veg,Dairy,kg,15.31,3.35,2.79,4,450,Supplier B,1.4,1.39
+16/08/2025,2,Tomato,Veg,Vegetable,kg,24.63,8.57,4.68,3,40,Supplier A,0.97,2.25
+16/08/2025,3,Onion,Veg,Vegetable,kg,16.59,3.78,0.72,1,35,Supplier B,1.45,0.95
+16/08/2025,4,Chicken,Non-Veg,Meat,kg,17.79,4.4,3.63,3,250,Supplier B,0.89,3.75
+16/08/2025,5,Mutton,Non-Veg,Meat,kg,12.53,7.74,3.98,1,600,Supplier B,1.45,4.18
+16/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,11.92,8.25,2.15,3,280,Supplier C,1.34,2.62
+16/08/2025,7,Eggs,Non-Veg,Poultry,pieces,14.28,5.05,3,1,6,Supplier C,1.27,4.81
+16/08/2025,8,Rice,Veg,Grain,kg,13.68,7.28,4.7,3,70,Supplier B,1.01,0.96
+16/08/2025,9,Sugar,Veg,Grocery,kg,17.28,6.54,3.29,2,50,Supplier A,1,1.39
+16/08/2025,10,Milk,Veg,Dairy,liter,19.17,6.8,4,4,50,Supplier C,1.49,3.11
+17/08/2025,1,Paneer,Veg,Dairy,kg,12,3.55,1.9,3,450,Supplier B,0.86,4.25
+17/08/2025,2,Tomato,Veg,Vegetable,kg,18.08,9.89,4.96,4,40,Supplier C,1.45,1.86
+17/08/2025,3,Onion,Veg,Vegetable,kg,7.17,4.14,0.78,4,35,Supplier A,1.04,1.36
+17/08/2025,4,Chicken,Non-Veg,Meat,kg,21.22,4.33,2.52,4,250,Supplier B,1.26,2.35
+17/08/2025,5,Mutton,Non-Veg,Meat,kg,20.19,7.05,3.88,3,600,Supplier B,0.88,1.47
+17/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,21.5,6.24,4.74,1,280,Supplier C,1.09,3.32
+17/08/2025,7,Eggs,Non-Veg,Poultry,pieces,19.84,5.5,2,4,6,Supplier B,1.02,4.55
+17/08/2025,8,Rice,Veg,Grain,kg,12.68,4.33,3.61,2,70,Supplier A,1.22,4.7
+17/08/2025,9,Sugar,Veg,Grocery,kg,21.72,4.21,4.38,1,50,Supplier B,1,2.66
+17/08/2025,10,Milk,Veg,Dairy,liter,20.01,7.43,4,4,50,Supplier C,1.18,0.58
+18/08/2025,1,Paneer,Veg,Dairy,kg,14.72,8.13,4.56,4,450,Supplier B,0.87,2.91
+18/08/2025,2,Tomato,Veg,Vegetable,kg,17.28,7.9,4.43,4,40,Supplier A,1.03,2
+18/08/2025,3,Onion,Veg,Vegetable,kg,17.95,8.61,0.55,1,35,Supplier B,0.85,0.49
+18/08/2025,4,Chicken,Non-Veg,Meat,kg,8.51,7.1,2.13,1,250,Supplier A,1.22,0.34
+18/08/2025,5,Mutton,Non-Veg,Meat,kg,9.31,7.61,3.82,4,600,Supplier A,1.41,1.12
+18/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,20.27,6.93,4.05,1,280,Supplier B,1.49,4.09
+18/08/2025,7,Eggs,Non-Veg,Poultry,pieces,14.48,8.47,9,4,6,Supplier C,0.84,1.74
+18/08/2025,8,Rice,Veg,Grain,kg,16.12,6.21,0.74,4,70,Supplier C,1.2,4.95
+18/08/2025,9,Sugar,Veg,Grocery,kg,16.45,9.28,1.12,3,50,Supplier C,1.13,4.1
+18/08/2025,10,Milk,Veg,Dairy,liter,15.37,3.36,8,2,50,Supplier C,0.86,1.05
+19/08/2025,1,Paneer,Veg,Dairy,kg,14.83,8.89,2.6,2,450,Supplier A,0.9,0.91
+19/08/2025,2,Tomato,Veg,Vegetable,kg,19.52,8.47,3.09,3,40,Supplier C,1.45,1.52
+19/08/2025,3,Onion,Veg,Vegetable,kg,20.04,7.79,1.03,1,35,Supplier A,1.46,3.01
+19/08/2025,4,Chicken,Non-Veg,Meat,kg,10.65,7.58,1.9,2,250,Supplier B,1.19,4.86
+19/08/2025,5,Mutton,Non-Veg,Meat,kg,9.75,5.92,3.72,3,600,Supplier B,1.34,2.56
+19/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,16.1,7.54,0.7,4,280,Supplier B,1.08,2.75
+19/08/2025,7,Eggs,Non-Veg,Poultry,pieces,17.79,6.07,8,3,6,Supplier A,0.87,1.28
+19/08/2025,8,Rice,Veg,Grain,kg,13.3,7.73,2.1,2,70,Supplier A,0.95,1.39
+19/08/2025,9,Sugar,Veg,Grocery,kg,15.14,3.2,1.8,4,50,Supplier B,1.09,0.21
+19/08/2025,10,Milk,Veg,Dairy,liter,15.36,4.62,2,4,50,Supplier C,0.98,4.84
+20/08/2025,1,Paneer,Veg,Dairy,kg,19.46,3.35,1.91,4,450,Supplier C,1.24,4.58
+20/08/2025,2,Tomato,Veg,Vegetable,kg,14.38,8.27,3.33,2,40,Supplier B,1.35,0.22
+20/08/2025,3,Onion,Veg,Vegetable,kg,13.95,9.26,2.29,3,35,Supplier A,1.18,4.16
+20/08/2025,4,Chicken,Non-Veg,Meat,kg,15.77,5.65,4.3,3,250,Supplier C,1.1,2.5
+20/08/2025,5,Mutton,Non-Veg,Meat,kg,14.83,4.92,1.62,2,600,Supplier A,1.03,2.87
+20/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,9.76,3.04,0.68,1,280,Supplier C,1.03,3.48
+20/08/2025,7,Eggs,Non-Veg,Poultry,pieces,16.93,5.42,1,2,6,Supplier A,1.11,4.1
+20/08/2025,8,Rice,Veg,Grain,kg,11.83,7.34,1.1,1,70,Supplier A,0.82,4.95
+20/08/2025,9,Sugar,Veg,Grocery,kg,18.11,7.82,3.22,1,50,Supplier B,0.94,1.52
+20/08/2025,10,Milk,Veg,Dairy,liter,21.31,5.94,3,4,50,Supplier A,1.09,2.73
+21/08/2025,1,Paneer,Veg,Dairy,kg,8.78,5.93,1.22,1,450,Supplier A,1.31,3.99
+21/08/2025,2,Tomato,Veg,Vegetable,kg,13.72,8.63,3.61,1,40,Supplier C,1.22,3.31
+21/08/2025,3,Onion,Veg,Vegetable,kg,9.74,3.17,1.23,1,35,Supplier A,1.01,4.74
+21/08/2025,4,Chicken,Non-Veg,Meat,kg,10.89,4.94,1.69,1,250,Supplier B,0.84,2.1
+21/08/2025,5,Mutton,Non-Veg,Meat,kg,14.29,5.75,0.68,1,600,Supplier B,1.46,3.66
+21/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,13.73,4.74,4.02,2,280,Supplier B,1.08,2.94
+21/08/2025,7,Eggs,Non-Veg,Poultry,pieces,12.09,3.43,7,3,6,Supplier B,0.99,3.55
+21/08/2025,8,Rice,Veg,Grain,kg,15.19,6.85,4.57,4,70,Supplier C,1.09,0.47
+21/08/2025,9,Sugar,Veg,Grocery,kg,9.57,5.22,1.24,4,50,Supplier A,1.45,4.09
+21/08/2025,10,Milk,Veg,Dairy,liter,15.75,5.36,4,4,50,Supplier A,1,1.44
+22/08/2025,1,Paneer,Veg,Dairy,kg,16.93,9.09,1.99,1,450,Supplier A,1.03,2.21
+22/08/2025,2,Tomato,Veg,Vegetable,kg,15.23,4.13,2.28,2,40,Supplier C,1.01,1.04
+22/08/2025,3,Onion,Veg,Vegetable,kg,17.81,8.14,4.6,3,35,Supplier B,1.09,1.81
+22/08/2025,4,Chicken,Non-Veg,Meat,kg,9.41,3.24,3.56,1,250,Supplier C,1.36,1.69
+22/08/2025,5,Mutton,Non-Veg,Meat,kg,21.25,5.41,1.61,4,600,Supplier A,1.01,4.48
+22/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,12.7,4.68,1.53,3,280,Supplier C,0.9,3.95
+22/08/2025,7,Eggs,Non-Veg,Poultry,pieces,10.58,3.32,4,3,6,Supplier C,1.05,3.69
+22/08/2025,8,Rice,Veg,Grain,kg,12.58,3.57,3.52,2,70,Supplier B,1.15,2.22
+22/08/2025,9,Sugar,Veg,Grocery,kg,8.57,5.46,1.03,3,50,Supplier A,1.41,2.89
+22/08/2025,10,Milk,Veg,Dairy,liter,22.78,8.38,3,3,50,Supplier B,1.1,2.06
+23/08/2025,1,Paneer,Veg,Dairy,kg,15.45,8.95,1.99,2,450,Supplier A,1.1,0.12
+23/08/2025,2,Tomato,Veg,Vegetable,kg,8.7,3.7,1.76,3,40,Supplier C,1.37,0.08
+23/08/2025,3,Onion,Veg,Vegetable,kg,19.03,9.94,0.68,1,35,Supplier C,1.35,3.26
+23/08/2025,4,Chicken,Non-Veg,Meat,kg,18.1,6.58,4.06,3,250,Supplier A,1.49,0.63
+23/08/2025,5,Mutton,Non-Veg,Meat,kg,21.23,5.27,3.53,2,600,Supplier C,1.46,4.45
+23/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,9.03,3.01,3.95,4,280,Supplier A,1.34,1.38
+23/08/2025,7,Eggs,Non-Veg,Poultry,pieces,17.86,7.63,8,2,6,Supplier A,0.84,1.09
+23/08/2025,8,Rice,Veg,Grain,kg,15.18,8.95,1.09,3,70,Supplier C,1.5,0.57
+23/08/2025,9,Sugar,Veg,Grocery,kg,15.24,5.88,1.33,1,50,Supplier B,0.81,2.33
+23/08/2025,10,Milk,Veg,Dairy,liter,17.88,3.19,9,4,50,Supplier C,1.27,3.89
+24/08/2025,1,Paneer,Veg,Dairy,kg,16.15,7.43,3.76,1,450,Supplier B,0.84,4.83
+24/08/2025,2,Tomato,Veg,Vegetable,kg,18.16,6.95,4.51,4,40,Supplier C,1.18,1.81
+24/08/2025,3,Onion,Veg,Vegetable,kg,11.19,8.6,4.28,2,35,Supplier C,0.9,2.03
+24/08/2025,4,Chicken,Non-Veg,Meat,kg,13.12,6.68,3.72,4,250,Supplier B,1.22,4.97
+24/08/2025,5,Mutton,Non-Veg,Meat,kg,19.45,7.3,1.89,2,600,Supplier C,0.8,1.48
+24/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,9.99,7.63,1.72,4,280,Supplier B,1.11,0.64
+24/08/2025,7,Eggs,Non-Veg,Poultry,pieces,21.27,9.32,6,3,6,Supplier C,1.04,2.78
+24/08/2025,8,Rice,Veg,Grain,kg,7.53,8.82,1.11,3,70,Supplier C,1.02,2.49
+24/08/2025,9,Sugar,Veg,Grocery,kg,19.19,5.02,4.52,2,50,Supplier B,0.8,0.59
+24/08/2025,10,Milk,Veg,Dairy,liter,13.35,4.78,3,2,50,Supplier C,1.37,0.46
+25/08/2025,1,Paneer,Veg,Dairy,kg,21.87,9.29,4.52,1,450,Supplier C,1.18,0.43
+25/08/2025,2,Tomato,Veg,Vegetable,kg,16.32,5.72,2.21,1,40,Supplier A,1.14,1.95
+25/08/2025,3,Onion,Veg,Vegetable,kg,7.34,8.81,1.12,2,35,Supplier B,1.17,2.22
+25/08/2025,4,Chicken,Non-Veg,Meat,kg,24.36,7.08,4.43,1,250,Supplier B,1.13,1.6
+25/08/2025,5,Mutton,Non-Veg,Meat,kg,14.27,9.02,1.93,4,600,Supplier B,0.89,1.58
+25/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,10.27,7.05,3.35,4,280,Supplier B,0.98,2.86
+25/08/2025,7,Eggs,Non-Veg,Poultry,pieces,25.09,6.5,7,2,6,Supplier B,1.35,0.46
+25/08/2025,8,Rice,Veg,Grain,kg,20.04,5.15,3.53,3,70,Supplier C,1.39,3.09
+25/08/2025,9,Sugar,Veg,Grocery,kg,8.26,9.74,1.38,4,50,Supplier C,1.01,1.41
+25/08/2025,10,Milk,Veg,Dairy,liter,15.29,3.4,9,3,50,Supplier A,1.13,4.88
+26/08/2025,1,Paneer,Veg,Dairy,kg,6.52,5.07,0.8,3,450,Supplier A,1.15,0.21
+26/08/2025,2,Tomato,Veg,Vegetable,kg,12.38,5.15,3.6,2,40,Supplier B,1.48,0.77
+26/08/2025,3,Onion,Veg,Vegetable,kg,9.99,9.26,2.95,3,35,Supplier B,1.13,3.2
+26/08/2025,4,Chicken,Non-Veg,Meat,kg,16.88,6.9,1.35,3,250,Supplier A,1.17,4.71
+26/08/2025,5,Mutton,Non-Veg,Meat,kg,22.66,9.83,3.8,1,600,Supplier C,1.03,3.51
+26/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,14.48,8.29,3.54,2,280,Supplier B,1.06,1.54
+26/08/2025,7,Eggs,Non-Veg,Poultry,pieces,17.76,3.84,9,4,6,Supplier C,1.04,2.9
+26/08/2025,8,Rice,Veg,Grain,kg,16.17,3.54,4.17,2,70,Supplier C,1.26,0.81
+26/08/2025,9,Sugar,Veg,Grocery,kg,16.77,5.48,4.99,1,50,Supplier A,1.12,4.36
+26/08/2025,10,Milk,Veg,Dairy,liter,20.22,5.71,9,3,50,Supplier B,1.12,3.08
+27/08/2025,1,Paneer,Veg,Dairy,kg,14.12,5.9,2.29,3,450,Supplier C,1.47,3.24
+27/08/2025,2,Tomato,Veg,Vegetable,kg,13.34,7.21,1.18,1,40,Supplier A,1.41,0.56
+27/08/2025,3,Onion,Veg,Vegetable,kg,9.28,7.73,1.84,4,35,Supplier A,0.95,3.67
+27/08/2025,4,Chicken,Non-Veg,Meat,kg,14.05,7.17,0.76,1,250,Supplier C,0.88,0.49
+27/08/2025,5,Mutton,Non-Veg,Meat,kg,11.07,6.71,1.64,3,600,Supplier C,1.44,2.83
+27/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,11.72,4,2.28,3,280,Supplier C,1.06,4.35
+27/08/2025,7,Eggs,Non-Veg,Poultry,pieces,11.21,9.58,5,2,6,Supplier A,1.15,2.35
+27/08/2025,8,Rice,Veg,Grain,kg,11.13,8.54,1.4,4,70,Supplier B,1.35,4.14
+27/08/2025,9,Sugar,Veg,Grocery,kg,20.86,3.87,1.75,2,50,Supplier A,1.03,4.94
+27/08/2025,10,Milk,Veg,Dairy,liter,21.83,3.28,6,2,50,Supplier A,1.1,2.35
+28/08/2025,1,Paneer,Veg,Dairy,kg,10.14,9.27,4.98,2,450,Supplier B,1.47,4.05
+28/08/2025,2,Tomato,Veg,Vegetable,kg,20.34,3.6,0.6,3,40,Supplier B,1.2,1.13
+28/08/2025,3,Onion,Veg,Vegetable,kg,16.24,3.17,2.08,4,35,Supplier C,1.22,0.27
+28/08/2025,4,Chicken,Non-Veg,Meat,kg,15.31,4.51,4.56,1,250,Supplier A,0.94,4.18
+28/08/2025,5,Mutton,Non-Veg,Meat,kg,10.48,4.85,2.49,2,600,Supplier B,1.19,4
+28/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,18.69,8.49,4.22,1,280,Supplier B,0.97,0.07
+28/08/2025,7,Eggs,Non-Veg,Poultry,pieces,21.08,4.54,7,3,6,Supplier C,0.81,2.39
+28/08/2025,8,Rice,Veg,Grain,kg,21.56,8.51,4.19,1,70,Supplier B,0.96,2.62
+28/08/2025,9,Sugar,Veg,Grocery,kg,9.7,6.09,3.5,3,50,Supplier A,1.32,0.71
+28/08/2025,10,Milk,Veg,Dairy,liter,8.77,5.78,3,1,50,Supplier C,1.42,4.76
+29/08/2025,1,Paneer,Veg,Dairy,kg,9.63,6.32,1.72,3,450,Supplier B,0.85,0.31
+29/08/2025,2,Tomato,Veg,Vegetable,kg,16.57,9.15,3.08,4,40,Supplier A,0.88,1.29
+29/08/2025,3,Onion,Veg,Vegetable,kg,21.3,8.76,4.63,2,35,Supplier C,1.25,2.71
+29/08/2025,4,Chicken,Non-Veg,Meat,kg,19.9,8.9,0.71,4,250,Supplier B,1.46,2.26
+29/08/2025,5,Mutton,Non-Veg,Meat,kg,21.88,8.3,4.93,2,600,Supplier A,1.05,1.23
+29/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,20.21,9.64,4.95,2,280,Supplier A,0.86,4.64
+29/08/2025,7,Eggs,Non-Veg,Poultry,pieces,17.09,4.19,2,4,6,Supplier A,1.09,3.21
+29/08/2025,8,Rice,Veg,Grain,kg,13.93,3.17,2.7,1,70,Supplier A,1.49,0.11
+29/08/2025,9,Sugar,Veg,Grocery,kg,20.21,6.85,0.69,4,50,Supplier C,1.08,1.58
+29/08/2025,10,Milk,Veg,Dairy,liter,11.45,4.25,5,3,50,Supplier B,1.21,1.04
+30/08/2025,1,Paneer,Veg,Dairy,kg,10.99,8.47,1.01,1,450,Supplier C,1.04,1.4
+30/08/2025,2,Tomato,Veg,Vegetable,kg,23.91,4.68,4.02,2,40,Supplier C,1.31,4.81
+30/08/2025,3,Onion,Veg,Vegetable,kg,17.16,8.18,2.7,2,35,Supplier B,1.36,0.9
+30/08/2025,4,Chicken,Non-Veg,Meat,kg,17.96,5.94,2,3,250,Supplier C,1.17,1.86
+30/08/2025,5,Mutton,Non-Veg,Meat,kg,8.53,9.7,0.81,3,600,Supplier A,1.09,0.7
+30/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,14.01,6.64,2.97,2,280,Supplier C,1.24,0.3
+30/08/2025,7,Eggs,Non-Veg,Poultry,pieces,13.94,3.93,3,4,6,Supplier B,1.2,3.65
+30/08/2025,8,Rice,Veg,Grain,kg,9.36,5.86,2.45,2,70,Supplier A,1.27,1.78
+30/08/2025,9,Sugar,Veg,Grocery,kg,13.96,5.5,2.68,3,50,Supplier A,0.97,1.75
+30/08/2025,10,Milk,Veg,Dairy,liter,17.08,6.87,5,1,50,Supplier B,0.85,1.12
+31/08/2025,1,Paneer,Veg,Dairy,kg,13.04,6.31,4.22,4,450,Supplier A,0.98,2.82
+31/08/2025,2,Tomato,Veg,Vegetable,kg,17.14,8.57,3.63,2,40,Supplier C,0.89,2.57
+31/08/2025,3,Onion,Veg,Vegetable,kg,12.24,9.38,2.48,4,35,Supplier C,1.16,3
+31/08/2025,4,Chicken,Non-Veg,Meat,kg,6.9,6.47,1.8,1,250,Supplier B,0.86,1.21
+31/08/2025,5,Mutton,Non-Veg,Meat,kg,8.5,3.9,1.93,1,600,Supplier A,0.86,2.36
+31/08/2025,6,Rohu Fish,Non-Veg,Fish,kg,16.58,5.85,3.32,1,280,Supplier C,1.25,1.27
+31/08/2025,7,Eggs,Non-Veg,Poultry,pieces,14.34,9.03,9,3,6,Supplier B,1.02,2.94
+31/08/2025,8,Rice,Veg,Grain,kg,20.45,7.28,3.32,2,70,Supplier C,1.2,4.57
+31/08/2025,9,Sugar,Veg,Grocery,kg,10.34,4.39,1.31,3,50,Supplier B,1.11,1.92
+31/08/2025,10,Milk,Veg,Dairy,liter,19.84,3.47,6,1,50,Supplier A,0.86,0.41
+01/09/2025,1,Paneer,Veg,Dairy,kg,14.04,4.5,1.27,4,450,Supplier A,1.05,0.07
+01/09/2025,2,Tomato,Veg,Vegetable,kg,14.03,9.04,3.22,1,40,Supplier A,1.45,3.99
+01/09/2025,3,Onion,Veg,Vegetable,kg,7.9,9.2,0.59,3,35,Supplier A,1.37,3.31
+01/09/2025,4,Chicken,Non-Veg,Meat,kg,21.73,3.13,4.49,1,250,Supplier C,1,3.6
+01/09/2025,5,Mutton,Non-Veg,Meat,kg,10.2,4.62,4.46,1,600,Supplier B,0.8,0.69
+01/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,9.93,4.47,4.56,1,280,Supplier C,0.97,3.37
+01/09/2025,7,Eggs,Non-Veg,Poultry,pieces,13.6,6.59,8,2,6,Supplier C,0.95,2.05
+01/09/2025,8,Rice,Veg,Grain,kg,19.57,9.54,4.89,2,70,Supplier A,1.42,1.87
+01/09/2025,9,Sugar,Veg,Grocery,kg,8.46,5.3,1.18,3,50,Supplier B,1.27,0.65
+01/09/2025,10,Milk,Veg,Dairy,liter,21.48,8.08,7,3,50,Supplier C,1.1,1.56
+02/09/2025,1,Paneer,Veg,Dairy,kg,19.58,4.63,3.4,3,450,Supplier C,1.17,0.03
+02/09/2025,2,Tomato,Veg,Vegetable,kg,21.83,8.78,4.65,3,40,Supplier B,1.43,3.76
+02/09/2025,3,Onion,Veg,Vegetable,kg,12.05,9.69,4.31,3,35,Supplier C,1.35,0.13
+02/09/2025,4,Chicken,Non-Veg,Meat,kg,13.57,8.69,4.56,2,250,Supplier A,1.37,1.58
+02/09/2025,5,Mutton,Non-Veg,Meat,kg,13.98,9.01,4.44,3,600,Supplier C,0.99,3.93
+02/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,11.06,8.97,4.6,2,280,Supplier B,1.15,1.66
+02/09/2025,7,Eggs,Non-Veg,Poultry,pieces,16.47,4.7,8,2,6,Supplier B,1.36,1.56
+02/09/2025,8,Rice,Veg,Grain,kg,11.44,9.67,4.38,1,70,Supplier B,0.96,3.41
+02/09/2025,9,Sugar,Veg,Grocery,kg,22.82,5.03,4.75,2,50,Supplier C,0.89,4.29
+02/09/2025,10,Milk,Veg,Dairy,liter,14.97,3.57,1,2,50,Supplier C,1.41,1.26
+03/09/2025,1,Paneer,Veg,Dairy,kg,7.06,8.02,1.26,3,450,Supplier B,0.86,1.09
+03/09/2025,2,Tomato,Veg,Vegetable,kg,18.69,7.74,1.38,1,40,Supplier C,1.3,0.95
+03/09/2025,3,Onion,Veg,Vegetable,kg,16.86,6.23,2.8,1,35,Supplier A,1.45,4.91
+03/09/2025,4,Chicken,Non-Veg,Meat,kg,15.73,6.28,4.7,4,250,Supplier C,1.05,3.49
+03/09/2025,5,Mutton,Non-Veg,Meat,kg,20.34,3.79,4.46,2,600,Supplier A,1.03,1.53
+03/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,11.07,9.04,0.82,3,280,Supplier B,0.97,1.35
+03/09/2025,7,Eggs,Non-Veg,Poultry,pieces,15.98,9.84,9,1,6,Supplier C,0.81,0.7
+03/09/2025,8,Rice,Veg,Grain,kg,22.59,5.58,2.95,4,70,Supplier A,0.92,2.64
+03/09/2025,9,Sugar,Veg,Grocery,kg,13.19,3.23,1.25,4,50,Supplier C,0.9,2.54
+03/09/2025,10,Milk,Veg,Dairy,liter,18.95,6.32,8,1,50,Supplier A,1.22,3.32
+04/09/2025,1,Paneer,Veg,Dairy,kg,13.7,8.5,2.37,3,450,Supplier A,1.4,4.48
+04/09/2025,2,Tomato,Veg,Vegetable,kg,10.59,4.94,3.53,3,40,Supplier A,1.16,3.76
+04/09/2025,3,Onion,Veg,Vegetable,kg,15.88,9.97,1.94,1,35,Supplier A,0.8,1.3
+04/09/2025,4,Chicken,Non-Veg,Meat,kg,15.75,6.35,2.19,2,250,Supplier B,0.8,1.1
+04/09/2025,5,Mutton,Non-Veg,Meat,kg,22.28,8.2,4.62,3,600,Supplier A,1.31,3.76
+04/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,20.28,4.62,4.44,1,280,Supplier C,1.16,0.6
+04/09/2025,7,Eggs,Non-Veg,Poultry,pieces,8.1,8.21,2,1,6,Supplier A,0.88,3.59
+04/09/2025,8,Rice,Veg,Grain,kg,20.57,4.63,0.66,3,70,Supplier A,0.99,3.75
+04/09/2025,9,Sugar,Veg,Grocery,kg,9.53,6.17,3.31,1,50,Supplier A,1.27,2.22
+04/09/2025,10,Milk,Veg,Dairy,liter,18.92,9.06,1,3,50,Supplier C,1.17,0.16
+05/09/2025,1,Paneer,Veg,Dairy,kg,17.79,5.25,0.67,3,450,Supplier A,0.97,3.77
+05/09/2025,2,Tomato,Veg,Vegetable,kg,22.8,9,2.92,3,40,Supplier A,1.17,1.34
+05/09/2025,3,Onion,Veg,Vegetable,kg,14.25,9.68,4.36,4,35,Supplier A,1.04,4.09
+05/09/2025,4,Chicken,Non-Veg,Meat,kg,9.23,5.15,4.22,1,250,Supplier C,1.18,0.69
+05/09/2025,5,Mutton,Non-Veg,Meat,kg,12.75,3.43,1.33,4,600,Supplier B,1.06,2.09
+05/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,23.02,6.45,4.44,1,280,Supplier B,1.39,2.69
+05/09/2025,7,Eggs,Non-Veg,Poultry,pieces,11.46,5.09,2,2,6,Supplier C,1.39,3.37
+05/09/2025,8,Rice,Veg,Grain,kg,20.39,4.99,4.62,1,70,Supplier A,1.44,0.35
+05/09/2025,9,Sugar,Veg,Grocery,kg,18.68,6.81,1.36,1,50,Supplier B,1.13,0.86
+05/09/2025,10,Milk,Veg,Dairy,liter,22.89,4.18,5,1,50,Supplier B,0.95,2.41
+06/09/2025,1,Paneer,Veg,Dairy,kg,18.57,6.52,1.02,1,450,Supplier C,1.42,4.1
+06/09/2025,2,Tomato,Veg,Vegetable,kg,10.66,5.02,1.4,2,40,Supplier A,1.33,4.76
+06/09/2025,3,Onion,Veg,Vegetable,kg,16.38,7.91,2.5,2,35,Supplier A,1.15,1.55
+06/09/2025,4,Chicken,Non-Veg,Meat,kg,20.17,7.52,4.08,2,250,Supplier A,1.08,0.59
+06/09/2025,5,Mutton,Non-Veg,Meat,kg,12.38,4.3,4.07,3,600,Supplier B,1.47,1.37
+06/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,15.07,3.3,4.79,1,280,Supplier C,0.88,4.26
+06/09/2025,7,Eggs,Non-Veg,Poultry,pieces,12.12,8.34,5,1,6,Supplier B,1.23,2.54
+06/09/2025,8,Rice,Veg,Grain,kg,14.82,8.38,2.65,3,70,Supplier A,0.9,0.96
+06/09/2025,9,Sugar,Veg,Grocery,kg,23.48,9.21,4.72,4,50,Supplier C,1.45,3.48
+06/09/2025,10,Milk,Veg,Dairy,liter,19.02,5.2,9,4,50,Supplier C,1.23,4.63
+07/09/2025,1,Paneer,Veg,Dairy,kg,19.54,6.86,4.21,4,450,Supplier A,0.94,0.66
+07/09/2025,2,Tomato,Veg,Vegetable,kg,11.07,7.5,1.57,4,40,Supplier A,1.17,2.93
+07/09/2025,3,Onion,Veg,Vegetable,kg,19.61,4.35,3.92,3,35,Supplier B,0.93,4
+07/09/2025,4,Chicken,Non-Veg,Meat,kg,19.25,5.4,0.99,3,250,Supplier C,0.85,2.06
+07/09/2025,5,Mutton,Non-Veg,Meat,kg,20.89,8.08,3.09,4,600,Supplier B,1.07,1.2
+07/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,8.07,5.09,0.86,1,280,Supplier C,1.39,1.16
+07/09/2025,7,Eggs,Non-Veg,Poultry,pieces,17.68,8.69,9,4,6,Supplier A,0.91,4.63
+07/09/2025,8,Rice,Veg,Grain,kg,12.94,8.19,4.85,1,70,Supplier C,1,2.22
+07/09/2025,9,Sugar,Veg,Grocery,kg,19.01,8.1,0.86,4,50,Supplier C,1.03,4.58
+07/09/2025,10,Milk,Veg,Dairy,liter,27.35,3.8,9,4,50,Supplier B,1.32,4.76
+08/09/2025,1,Paneer,Veg,Dairy,kg,21.4,3.35,3.19,3,450,Supplier B,0.95,2.5
+08/09/2025,2,Tomato,Veg,Vegetable,kg,10.74,6.41,4.43,2,40,Supplier B,1.47,1.71
+08/09/2025,3,Onion,Veg,Vegetable,kg,14.84,5.46,2.5,2,35,Supplier A,1.01,2.77
+08/09/2025,4,Chicken,Non-Veg,Meat,kg,12.12,8.08,2.44,1,250,Supplier B,1.05,4.24
+08/09/2025,5,Mutton,Non-Veg,Meat,kg,23.18,7.36,4.07,2,600,Supplier C,0.83,2.72
+08/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,15.54,3.14,3.85,2,280,Supplier A,1.12,3.37
+08/09/2025,7,Eggs,Non-Veg,Poultry,pieces,17.35,7.44,7,4,6,Supplier A,0.95,3.31
+08/09/2025,8,Rice,Veg,Grain,kg,14.96,6.39,1.01,1,70,Supplier B,0.95,2.41
+08/09/2025,9,Sugar,Veg,Grocery,kg,20.58,9.7,4.85,2,50,Supplier B,1.01,4.03
+08/09/2025,10,Milk,Veg,Dairy,liter,16.61,4.77,1,2,50,Supplier B,1.16,3.33
+09/09/2025,1,Paneer,Veg,Dairy,kg,8.24,3.15,2.43,3,450,Supplier A,1.26,1.21
+09/09/2025,2,Tomato,Veg,Vegetable,kg,17.54,4.07,4.28,3,40,Supplier C,1.14,4.69
+09/09/2025,3,Onion,Veg,Vegetable,kg,21.48,5.93,3.65,3,35,Supplier B,1.25,1.71
+09/09/2025,4,Chicken,Non-Veg,Meat,kg,19.27,3.84,0.81,4,250,Supplier C,1.23,4.21
+09/09/2025,5,Mutton,Non-Veg,Meat,kg,9.85,6.89,1.97,3,600,Supplier C,1.41,1.7
+09/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,17.55,8.93,0.9,3,280,Supplier B,1.38,1.37
+09/09/2025,7,Eggs,Non-Veg,Poultry,pieces,20.6,6.75,5,3,6,Supplier B,1,0.7
+09/09/2025,8,Rice,Veg,Grain,kg,19.05,8.86,2.83,2,70,Supplier B,1.27,4.29
+09/09/2025,9,Sugar,Veg,Grocery,kg,21.76,8.03,2.46,4,50,Supplier C,0.86,0.96
+09/09/2025,10,Milk,Veg,Dairy,liter,7.79,8.08,2,1,50,Supplier A,1.37,3.96
+10/09/2025,1,Paneer,Veg,Dairy,kg,8.53,4.22,2.67,2,450,Supplier B,1.23,1.9
+10/09/2025,2,Tomato,Veg,Vegetable,kg,20.77,9.46,4.86,1,40,Supplier B,0.93,3.61
+10/09/2025,3,Onion,Veg,Vegetable,kg,14.29,3.17,1.98,4,35,Supplier B,1.17,2.45
+10/09/2025,4,Chicken,Non-Veg,Meat,kg,14.79,4.38,2,4,250,Supplier C,1.34,1.29
+10/09/2025,5,Mutton,Non-Veg,Meat,kg,14.83,8.99,2.23,2,600,Supplier C,1.19,1.38
+10/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,21.05,9.46,2.06,3,280,Supplier B,1.31,1.44
+10/09/2025,7,Eggs,Non-Veg,Poultry,pieces,11.55,6.32,6,4,6,Supplier B,0.83,4.26
+10/09/2025,8,Rice,Veg,Grain,kg,15.07,3.44,0.72,3,70,Supplier C,1.48,0.43
+10/09/2025,9,Sugar,Veg,Grocery,kg,17.04,4.66,2.83,4,50,Supplier C,1.35,2.38
+10/09/2025,10,Milk,Veg,Dairy,liter,20.85,8.92,9,2,50,Supplier C,1.15,0.97
+11/09/2025,1,Paneer,Veg,Dairy,kg,9.89,7.04,3.96,3,450,Supplier A,1.08,3.96
+11/09/2025,2,Tomato,Veg,Vegetable,kg,13.15,8.03,2.41,3,40,Supplier C,1.39,2.19
+11/09/2025,3,Onion,Veg,Vegetable,kg,13.01,3.28,1.68,3,35,Supplier B,1.04,4.3
+11/09/2025,4,Chicken,Non-Veg,Meat,kg,13.69,7.32,3.44,2,250,Supplier A,0.87,1.83
+11/09/2025,5,Mutton,Non-Veg,Meat,kg,23.44,9.79,3.95,4,600,Supplier A,1,2.58
+11/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,20.55,7.8,2.83,2,280,Supplier B,1.33,2.41
+11/09/2025,7,Eggs,Non-Veg,Poultry,pieces,13.55,3.67,6,2,6,Supplier A,1.14,0.28
+11/09/2025,8,Rice,Veg,Grain,kg,18.77,6.82,4.61,1,70,Supplier A,0.95,1.59
+11/09/2025,9,Sugar,Veg,Grocery,kg,9.36,8.26,2.82,2,50,Supplier A,1.47,0.08
+11/09/2025,10,Milk,Veg,Dairy,liter,19.05,3.56,5,1,50,Supplier A,1.4,1.97
+12/09/2025,1,Paneer,Veg,Dairy,kg,7.59,8.22,2.06,1,450,Supplier B,1.42,2.03
+12/09/2025,2,Tomato,Veg,Vegetable,kg,21.91,7.36,3.42,1,40,Supplier C,1.39,1.58
+12/09/2025,3,Onion,Veg,Vegetable,kg,17.69,5.82,2.64,3,35,Supplier B,0.93,1.5
+12/09/2025,4,Chicken,Non-Veg,Meat,kg,16.01,4.58,3.9,2,250,Supplier B,1.5,4.72
+12/09/2025,5,Mutton,Non-Veg,Meat,kg,11.32,6.1,2.53,3,600,Supplier A,0.89,1.05
+12/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,17.96,5.98,1.42,4,280,Supplier B,1.02,4.04
+12/09/2025,7,Eggs,Non-Veg,Poultry,pieces,14.53,3.26,5,1,6,Supplier C,1.44,2.69
+12/09/2025,8,Rice,Veg,Grain,kg,19.69,3.94,2.25,2,70,Supplier C,1.11,0.93
+12/09/2025,9,Sugar,Veg,Grocery,kg,19.9,3.69,2.7,2,50,Supplier A,1.03,1.38
+12/09/2025,10,Milk,Veg,Dairy,liter,22.41,9.47,8,3,50,Supplier A,1.36,1.02
+13/09/2025,1,Paneer,Veg,Dairy,kg,9.78,5.71,3.82,3,450,Supplier A,1.47,1.02
+13/09/2025,2,Tomato,Veg,Vegetable,kg,10.33,5.37,4.63,3,40,Supplier A,1.36,1.89
+13/09/2025,3,Onion,Veg,Vegetable,kg,20.5,4.26,2.46,3,35,Supplier B,1.26,2.71
+13/09/2025,4,Chicken,Non-Veg,Meat,kg,15.63,6.42,1.73,3,250,Supplier B,1.32,2.22
+13/09/2025,5,Mutton,Non-Veg,Meat,kg,7.41,5.1,1.53,2,600,Supplier B,1.26,1.85
+13/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,20.34,9.06,1.03,2,280,Supplier B,0.91,4.42
+13/09/2025,7,Eggs,Non-Veg,Poultry,pieces,11.08,8.57,1,4,6,Supplier C,1.09,3.51
+13/09/2025,8,Rice,Veg,Grain,kg,7.88,7.84,2.77,3,70,Supplier B,1.16,3.99
+13/09/2025,9,Sugar,Veg,Grocery,kg,13.54,6.6,3.88,3,50,Supplier A,1.3,4.55
+13/09/2025,10,Milk,Veg,Dairy,liter,25.97,9.05,9,4,50,Supplier B,1.01,4.69
+14/09/2025,1,Paneer,Veg,Dairy,kg,18.99,7.82,2.64,2,450,Supplier A,1.14,4.31
+14/09/2025,2,Tomato,Veg,Vegetable,kg,14.06,5.92,0.81,3,40,Supplier B,0.95,4.37
+14/09/2025,3,Onion,Veg,Vegetable,kg,7.14,8.76,1.21,4,35,Supplier B,1,2.56
+14/09/2025,4,Chicken,Non-Veg,Meat,kg,20.48,5.13,2.61,2,250,Supplier C,1.16,0.88
+14/09/2025,5,Mutton,Non-Veg,Meat,kg,23.32,4.41,3.72,1,600,Supplier A,1.03,0.83
+14/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,14.88,9.92,4.73,2,280,Supplier B,0.84,1.65
+14/09/2025,7,Eggs,Non-Veg,Poultry,pieces,16.28,7.94,6,1,6,Supplier B,1.3,0.48
+14/09/2025,8,Rice,Veg,Grain,kg,9.53,3.28,1.77,1,70,Supplier C,0.81,0.24
+14/09/2025,9,Sugar,Veg,Grocery,kg,12.57,9.55,1.35,3,50,Supplier B,1.35,0.14
+14/09/2025,10,Milk,Veg,Dairy,liter,7.68,7.27,1,2,50,Supplier C,1.17,2.16
+15/09/2025,1,Paneer,Veg,Dairy,kg,13.49,9.21,2.65,1,450,Supplier B,1.14,3.93
+15/09/2025,2,Tomato,Veg,Vegetable,kg,10.61,9.52,4.75,4,40,Supplier A,1,2.26
+15/09/2025,3,Onion,Veg,Vegetable,kg,11.95,7.06,4.81,2,35,Supplier A,1.38,4.76
+15/09/2025,4,Chicken,Non-Veg,Meat,kg,17.5,8.74,3.69,3,250,Supplier A,0.91,0.41
+15/09/2025,5,Mutton,Non-Veg,Meat,kg,15.14,4.81,2.48,4,600,Supplier B,1.41,0.58
+15/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,18.32,5.75,2.63,1,280,Supplier C,1.44,2.85
+15/09/2025,7,Eggs,Non-Veg,Poultry,pieces,15.38,9.56,1,4,6,Supplier C,0.91,0.46
+15/09/2025,8,Rice,Veg,Grain,kg,17.88,3.1,4.82,3,70,Supplier C,1.28,2.67
+15/09/2025,9,Sugar,Veg,Grocery,kg,12.07,9.07,3.87,2,50,Supplier A,1.17,2.69
+15/09/2025,10,Milk,Veg,Dairy,liter,10.45,3.39,4,1,50,Supplier C,1.15,4.27
+16/09/2025,1,Paneer,Veg,Dairy,kg,11.62,6.81,3.21,2,450,Supplier A,0.86,1.48
+16/09/2025,2,Tomato,Veg,Vegetable,kg,10.51,8.96,3.51,3,40,Supplier C,1.07,0.85
+16/09/2025,3,Onion,Veg,Vegetable,kg,13.54,8.47,2.06,4,35,Supplier B,1.16,1.68
+16/09/2025,4,Chicken,Non-Veg,Meat,kg,14.15,7.94,4.08,1,250,Supplier A,1.15,1.12
+16/09/2025,5,Mutton,Non-Veg,Meat,kg,6.81,7.54,1.67,4,600,Supplier A,1.39,2.56
+16/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,16.46,7.58,0.86,1,280,Supplier C,1.41,2.85
+16/09/2025,7,Eggs,Non-Veg,Poultry,pieces,24.89,7.62,6,4,6,Supplier A,1.12,0.46
+16/09/2025,8,Rice,Veg,Grain,kg,20.29,4.71,2.28,3,70,Supplier A,1.19,3
+16/09/2025,9,Sugar,Veg,Grocery,kg,18.16,8.86,2.81,4,50,Supplier A,1.02,2.22
+16/09/2025,10,Milk,Veg,Dairy,liter,15,3.84,6,1,50,Supplier A,0.83,0.26
+17/09/2025,1,Paneer,Veg,Dairy,kg,12.54,5.21,2.24,4,450,Supplier C,1.3,4.74
+17/09/2025,2,Tomato,Veg,Vegetable,kg,16.99,6.6,0.53,2,40,Supplier B,1.2,2.22
+17/09/2025,3,Onion,Veg,Vegetable,kg,13.55,7.77,4.93,3,35,Supplier A,1.07,4.25
+17/09/2025,4,Chicken,Non-Veg,Meat,kg,7.85,6.44,2.73,1,250,Supplier A,0.95,3.7
+17/09/2025,5,Mutton,Non-Veg,Meat,kg,9.75,8.91,4.29,2,600,Supplier A,1.46,1.55
+17/09/2025,6,Rohu Fish,Non-Veg,Fish,kg,10.34,3.48,3.55,1,280,Supplier B,1.23,1.74
+17/09/2025,7,Eggs,Non-Veg,Poultry,pieces,26.17,3.63,8,4,6,Supplier B,0.95,1.19
+17/09/2025,8,Rice,Veg,Grain,kg,17.91,4.52,2.35,3,70,Supplier C,1.41,0.7
+17/09/2025,9,Sugar,Veg,Grocery,kg,15.7,6.11,4.42,1,50,Supplier A,1.02,0.34
+17/09/2025,10,Milk,Veg,Dairy,liter,20.59,8.44,8,4,50,Supplier C,0.81,3.73
